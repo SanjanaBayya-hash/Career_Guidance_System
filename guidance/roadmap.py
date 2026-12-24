@@ -1,0 +1,3 @@
+def build(career):
+ groups=[career.skills[:2],career.skills[2:4],career.skills[4:]];labels=['Foundations','Build core capability','Prove your skills']
+ return [{'id':f'phase-{i+1}','title':labels[i],'duration':['2 weeks','3 weeks','4 weeks'][i],'topics':group,'resources':[{'title':f'{skill} learning guide','url':f"https://www.google.com/search?q={skill.replace(' ','+')}+tutorial"} for skill in group],'exercises':[f'Complete a focused {skill} practice session' for skill in group],'project':f'Build a small portfolio project demonstrating {", ".join(group) or career.title}'} for i,group in enumerate(groups)]

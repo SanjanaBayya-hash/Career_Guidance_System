@@ -1,0 +1,14 @@
+[
+ {"title":"AI/ML Engineer","category":"Artificial Intelligence","skills":["Python","Machine learning","Deep learning","Model evaluation","SQL"],"technologies":["Python","PyTorch","scikit-learn","Docker"]},
+ {"title":"Data Scientist","category":"Data & Analytics","skills":["Python","Statistics","SQL","Data visualization","Machine learning"],"technologies":["Python","pandas","Jupyter","scikit-learn"]},
+ {"title":"Data Analyst","category":"Data & Analytics","skills":["SQL","Data visualization","Excel","Statistics","Communication"],"technologies":["SQL","Tableau","Power BI","Python"]},
+ {"title":"NLP Engineer","category":"Artificial Intelligence","skills":["Python","NLP","Machine learning","Transformers","Model evaluation"],"technologies":["Python","spaCy","Hugging Face","PyTorch"]},
+ {"title":"Generative AI Engineer","category":"Artificial Intelligence","skills":["Python","LLMs","Prompt engineering","RAG","Vector databases"],"technologies":["Python","OpenAI API","LangChain","pgvector"]},
+ {"title":"Backend Developer","category":"Software Engineering","skills":["Python","API design","Databases","Testing","System design"],"technologies":["Django","PostgreSQL","Redis","Docker"]},
+ {"title":"Full Stack Developer","category":"Software Engineering","skills":["TypeScript","React","API design","Databases","CSS"],"technologies":["React","TypeScript","Django","PostgreSQL"]},
+ {"title":"Cloud Engineer","category":"Cloud & Infrastructure","skills":["Linux","Networking","Cloud platforms","Infrastructure as code","Security"],"technologies":["AWS","Terraform","Docker","Kubernetes"]},
+ {"title":"Cybersecurity Analyst","category":"Security","skills":["Networking","Security fundamentals","Incident response","Linux","Communication"],"technologies":["SIEM","Wireshark","Python","Splunk"]},
+ {"title":"DevOps Engineer","category":"Cloud & Infrastructure","skills":["Linux","CI/CD","Cloud platforms","Containers","Automation"],"technologies":["Docker","Kubernetes","GitHub Actions","Terraform"]},
+ {"title":"Business Analyst","category":"Business & Product","skills":["Requirements analysis","SQL","Communication","Process mapping","Data visualization"],"technologies":["Jira","Excel","SQL","Power BI"]},
+ {"title":"UI/UX Designer","category":"Design & Product","skills":["User research","Interaction design","Prototyping","Visual design","Accessibility"],"technologies":["Figma","FigJam","HTML","CSS"]}
+]
