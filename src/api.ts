@@ -1,3 +1,3 @@
-const base=import.meta.env.VITE_API_URL||'http://127.0.0.1:8000';let token='';
+const base=import.meta.env.DEV?(import.meta.env.VITE_API_URL||'http://127.0.0.1:8000'):'';let token='';
 export async function api<T=any>(path:string,options:RequestInit={}):Promise<T>{const headers=new Headers(options.headers);if(!(options.body instanceof FormData))headers.set('Content-Type','application/json');if(token)headers.set('X-CSRFToken',token);const res=await fetch(base+'/api'+path,{...options,headers,credentials:'include'});if(res.status===204)return undefined as T;let data:any;try{data=await res.json()}catch{data={}}if(!res.ok)throw new Error(data.detail||data.email||data.password?.[0]||'Something went wrong. Please try again.');return data}
 export async function csrf(){const data=await api<{csrfToken:string}>('/csrf/');token=data.csrfToken;return data}
