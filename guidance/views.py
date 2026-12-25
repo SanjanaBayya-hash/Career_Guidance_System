@@ -53,7 +53,7 @@ def profile(request):
 @api_view(['GET'])
 @permission_classes([AllowAny])
 def careers(request):
- qs=Career.objects.all();q=request.query_params.get('q','');category=request.query_params.get('category','')
+ qs=Career.objects.filter(active=True);q=request.query_params.get('q','');category=request.query_params.get('category','')
  if q:qs=qs.filter(title__icontains=q)|qs.filter(description__icontains=q)|qs.filter(keywords__icontains=q)
  if category:qs=qs.filter(category__iexact=category)
  return Response(CareerSerializer(qs.order_by('title'),many=True).data)
@@ -64,8 +64,9 @@ def career_detail(request,slug):
  except Career.DoesNotExist:return Response({'detail':'Career not found.'},status=404)
  if request.user.is_authenticated:CareerView.objects.update_or_create(user=request.user,career=c)
  return Response(CareerSerializer(c).data)
-@api_view(['POST'])
+@api_view(['GET','POST'])
 def assessment(request):
+ if request.method=='GET':return Response(AssessmentSerializer(request.user.assessments.order_by('-updated_at')[:10],many=True).data)
  a=Assessment.objects.create(user=request.user);return Response(AssessmentSerializer(a).data,status=201)
 @api_view(['GET','PATCH'])
 def assessment_detail(request,pk):
@@ -73,21 +74,24 @@ def assessment_detail(request,pk):
  except Assessment.DoesNotExist:return Response(status=404)
  if request.method=='GET':return Response(AssessmentSerializer(a).data)
  ser=AssessmentSerializer(a,data=request.data,partial=True);ser.is_valid(raise_exception=True);ser.save();answers=ser.data['answers'];p,_=Profile.objects.get_or_create(user=request.user)
- for key in ['education','experience','bio','technical_skills','soft_skills','interests','goals','learning_style']:
+ for key in ['education','education_level','education_stream','experience','bio','skills_description','technical_skills','soft_skills','strengths','interests','preferred_activities','work_preferences','goals','learning_style']:
   if key in answers:
    value=answers[key]
-   if key in ['technical_skills','soft_skills','interests'] and isinstance(value,str):value=[x.strip() for x in value.split(',') if x.strip()]
+   if key in ['technical_skills','soft_skills','strengths','interests','preferred_activities','work_preferences'] and isinstance(value,str):value=[x.strip() for x in value.split(',') if x.strip()]
    setattr(p,key,value)
  p.save();return Response(ser.data)
 @api_view(['GET'])
 def recommendations(request):
- p,_=Profile.objects.get_or_create(user=request.user);results=recommend({k:getattr(p,k) for k in ['education','experience','bio','technical_skills','soft_skills','interests','goals']},list(Career.objects.all()),int(request.query_params.get('limit',5)))
- return Response([{'career':CareerSerializer(x['career']).data,'score':x['score'],'reasons':x['reasons'],'matched_skills':x['matched_skills'],'missing_skills':x['missing_skills'],'score_note':'TF-IDF cosine similarity measures text alignment. This is not a hiring probability.'} for x in results])
+ p,_=Profile.objects.get_or_create(user=request.user)
+ profile={k:getattr(p,k) for k in ['education','education_level','education_stream','experience','bio','skills_description','technical_skills','soft_skills','strengths','interests','preferred_activities','work_preferences','goals']}
+ result=recommend(profile,list(Career.objects.filter(active=True)))
+ result['results']=[{**x,'career':CareerSerializer(x['career']).data} for x in result['results']]
+ return Response(result)
 @api_view(['GET'])
 def skill_gap(request,slug):
  c=Career.objects.filter(slug=slug).first()
  if not c:return Response(status=404)
- p,_=Profile.objects.get_or_create(user=request.user);return Response(analyze(c,p.technical_skills+p.soft_skills))
+ p,_=Profile.objects.get_or_create(user=request.user);return Response(analyze(c,p.technical_skills+p.soft_skills+p.strengths,p.skills_description+' '+p.bio))
 @api_view(['GET'])
 def roadmap(request,slug):
  c=Career.objects.filter(slug=slug).first()
@@ -111,7 +115,7 @@ def saved(request,slug=None):
 @api_view(['GET'])
 def dashboard(request):
  p,_=Profile.objects.get_or_create(user=request.user);views=CareerView.objects.filter(user=request.user).select_related('career').order_by('-viewed_at')[:5];assess=request.user.assessments.order_by('-updated_at')[:10]
- done=RoadmapProgress.objects.filter(user=request.user,done=True).count();owned=set(x.lower() for x in p.technical_skills+p.soft_skills); careers=list(Career.objects.all());skill_total=sum(len(c.skills) for c in careers);skill_coverage=round(100*sum(1 for c in careers for s in c.skills if s.lower() in owned)/max(skill_total,1));roadmap_score=min(100,done*10);readiness=round(.7*skill_coverage+.3*roadmap_score)
+ done=RoadmapProgress.objects.filter(user=request.user,done=True).count();owned=set(x.lower() for x in p.technical_skills+p.soft_skills); careers=list(Career.objects.filter(active=True));skill_total=sum(len(c.skills) for c in careers);skill_coverage=round(100*sum(1 for c in careers for s in c.skills if s.lower() in owned)/max(skill_total,1));roadmap_score=min(100,done*10);readiness=round(.7*skill_coverage+.3*roadmap_score)
  return Response({'profile':ProfileSerializer(p).data,'saved':SavedCareerSerializer(SavedCareer.objects.filter(user=request.user).select_related('career'),many=True).data,'recent':[CareerSerializer(v.career).data for v in views],'assessments':AssessmentSerializer(assess,many=True).data,'progress':done,'readiness':readiness,'readiness_breakdown':{'profile_skill_coverage':skill_coverage,'roadmap_completion':roadmap_score,'formula':'70% skill coverage across the career library + 30% roadmap completion; directional, not a hiring probability.'}})
 @api_view(['POST'])
 @permission_classes([AllowAny])
@@ -143,9 +147,19 @@ def resume(request):
    from docx import Document;text=' '.join(p.text for p in Document(f).paragraphs)
   else:text=f.read().decode('utf-8','ignore')
  except Exception:return Response({'file':'Could not read this resume.'},status=400)
- vocab={s for c in Career.objects.all() for s in c.skills};found=[s for s in vocab if re.search(r'\b'+re.escape(s)+r'\b',text,re.I)];p,_=Profile.objects.get_or_create(user=request.user);p.technical_skills=list(set(p.technical_skills+found));p.save();return Response({'skills':found,'stored':False})
+ from .recommendation import terms,phrase_hit
+ vocab=sorted({s for c in Career.objects.filter(active=True) for s in c.skills});resume_terms=terms(text);found=[s for s in vocab if phrase_hit(s,resume_terms)];p,_=Profile.objects.get_or_create(user=request.user);p.technical_skills=sorted(set(p.technical_skills+found));p.save();return Response({'skills':found,'stored':False})
 @api_view(['POST'])
 def assistant(request):
- q=request.data.get('question','').lower();cs=list(Career.objects.all());tokens=set(re.findall(r'[a-z]+',q));candidates=sorted(cs,key=lambda c:len(tokens & set((c.title+' '+c.description+' '+' '.join(c.skills)).lower().split())),reverse=True)[:3]
- if not candidates:return Response({'answer':'I could not find a matching career in the career dataset. Try asking about a role, skill or technology.'})
- c=candidates[0];return Response({'answer':f'{c.title}: {c.description} Core skills include {", ".join(c.skills)}. Common technologies include {", ".join(c.technologies)}. Growth paths include {", ".join(c.growth)}.'})
+ q=request.data.get('question','').strip()
+ if not q:return Response({'detail':'Ask a question about an occupation, field, skill or route.'},status=400)
+ from .recommendation import terms
+ query=terms(q);ranked=[]
+ for c in Career.objects.filter(active=True):
+  content=' '.join([c.title,c.description,c.category,c.keywords,' '.join(c.skills),' '.join(c.responsibilities),c.education_route])
+  overlap=query&terms(content)
+  if overlap:ranked.append((len(overlap)/max(1,len(query)),c))
+ ranked.sort(key=lambda x:(x[0],x[1].title),reverse=True)
+ if not ranked:return Response({'answer':'I could not find enough evidence in the occupation catalogue to answer that. Try naming a field, occupation, skill or study route.','careers':[]})
+ matches=[c for _,c in ranked[:3]]
+ return Response({'answer':'I can ground this in the occupation catalogue. Compare the roles and follow their linked official sources for current education, exam and licence details.','careers':[{'slug':c.slug,'title':c.title,'field':c.field,'description':c.description,'education_route':c.education_route,'entrance_exams':c.entrance_exams,'licensure':c.licensure,'resources':c.resources} for c in matches]})

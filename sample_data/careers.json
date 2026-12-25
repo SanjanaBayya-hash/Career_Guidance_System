@@ -1,14 +1,4516 @@
-[
- {"title":"AI/ML Engineer","category":"Artificial Intelligence","skills":["Python","Machine learning","Deep learning","Model evaluation","SQL"],"technologies":["Python","PyTorch","scikit-learn","Docker"]},
- {"title":"Data Scientist","category":"Data & Analytics","skills":["Python","Statistics","SQL","Data visualization","Machine learning"],"technologies":["Python","pandas","Jupyter","scikit-learn"]},
- {"title":"Data Analyst","category":"Data & Analytics","skills":["SQL","Data visualization","Excel","Statistics","Communication"],"technologies":["SQL","Tableau","Power BI","Python"]},
- {"title":"NLP Engineer","category":"Artificial Intelligence","skills":["Python","NLP","Machine learning","Transformers","Model evaluation"],"technologies":["Python","spaCy","Hugging Face","PyTorch"]},
- {"title":"Generative AI Engineer","category":"Artificial Intelligence","skills":["Python","LLMs","Prompt engineering","RAG","Vector databases"],"technologies":["Python","OpenAI API","LangChain","pgvector"]},
- {"title":"Backend Developer","category":"Software Engineering","skills":["Python","API design","Databases","Testing","System design"],"technologies":["Django","PostgreSQL","Redis","Docker"]},
- {"title":"Full Stack Developer","category":"Software Engineering","skills":["TypeScript","React","API design","Databases","CSS"],"technologies":["React","TypeScript","Django","PostgreSQL"]},
- {"title":"Cloud Engineer","category":"Cloud & Infrastructure","skills":["Linux","Networking","Cloud platforms","Infrastructure as code","Security"],"technologies":["AWS","Terraform","Docker","Kubernetes"]},
- {"title":"Cybersecurity Analyst","category":"Security","skills":["Networking","Security fundamentals","Incident response","Linux","Communication"],"technologies":["SIEM","Wireshark","Python","Splunk"]},
- {"title":"DevOps Engineer","category":"Cloud & Infrastructure","skills":["Linux","CI/CD","Cloud platforms","Containers","Automation"],"technologies":["Docker","Kubernetes","GitHub Actions","Terraform"]},
- {"title":"Business Analyst","category":"Business & Product","skills":["Requirements analysis","SQL","Communication","Process mapping","Data visualization"],"technologies":["Jira","Excel","SQL","Power BI"]},
- {"title":"UI/UX Designer","category":"Design & Product","skills":["User research","Interaction design","Prototyping","Visual design","Accessibility"],"technologies":["Figma","FigJam","HTML","CSS"]}
-]
+{
+  "attribution": {
+    "name": "O*NET 31.1 Database by USDOL/ETA",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution_url": "https://www.onetcenter.org/license_db.html",
+    "modification_notice": "Occupation labels and O*NET-SOC codes are mapped from O*NET 31.1. Descriptions, tags and India pathway notes are adapted or added for Career Compass. USDOL/ETA has not approved, endorsed or tested these modifications.",
+    "source_url": "https://www.onetcenter.org/license_db.html"
+  },
+  "roles": [
+    {
+      "slug": "civil-engineer",
+      "title": "Civil Engineer",
+      "onet_code": "17-2051.00",
+      "category": "Engineering",
+      "field": "Engineering",
+      "description": "Civil Engineer: plans and designs infrastructure; inspects works; resolves engineering problems.",
+      "skills": [
+        "civil engineering",
+        "infrastructure",
+        "construction",
+        "mathematics"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "plans and designs infrastructure",
+        "inspects works",
+        "resolves engineering problems"
+      ],
+      "growth": [],
+      "keywords": "infrastructure machines technical civil engineering design build maths mathematics engineering construction",
+      "interests": [
+        "civil engineering",
+        "infrastructure",
+        "construction",
+        "mathematics",
+        "engineering",
+        "design",
+        "maths",
+        "machines",
+        "build",
+        "technical"
+      ],
+      "activities": [
+        "plans and designs infrastructure",
+        "inspects works",
+        "resolves engineering problems"
+      ],
+      "work_preferences": [
+        "hands-on",
+        "team",
+        "structured"
+      ],
+      "education_band": 3,
+      "education_route": "Common planning route: higher-secondary science with mathematics or an appropriate diploma, then relevant engineering study. Institution/state eligibility and lateral-entry rules vary.",
+      "entrance_exams": [
+        {
+          "name": "JEE Main",
+          "url": "https://jeemain.nta.nic.in/",
+          "note": "Some relevant programmes use this examination. Check current official notices and each institution; it is not a universal occupation requirement."
+        }
+      ],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would plans and designs infrastructure. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/17-2051.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        },
+        {
+          "title": "JEE Main official information",
+          "url": "https://jeemain.nta.nic.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/17-2051.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/17-2051.00",
+        "https://jeemain.nta.nic.in/"
+      ]
+    },
+    {
+      "slug": "mechanical-engineer",
+      "title": "Mechanical Engineer",
+      "onet_code": "17-2141.00",
+      "category": "Engineering",
+      "field": "Engineering",
+      "description": "Mechanical Engineer: designs mechanical systems; tests components; investigates failures.",
+      "skills": [
+        "mechanical design",
+        "machines",
+        "physics",
+        "manufacturing"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "designs mechanical systems",
+        "tests components",
+        "investigates failures"
+      ],
+      "growth": [],
+      "keywords": "machines technical manufacturing physics design build maths engineering mechanical design",
+      "interests": [
+        "mechanical design",
+        "machines",
+        "physics",
+        "manufacturing",
+        "engineering",
+        "design",
+        "maths",
+        "build",
+        "technical"
+      ],
+      "activities": [
+        "designs mechanical systems",
+        "tests components",
+        "investigates failures"
+      ],
+      "work_preferences": [
+        "hands-on",
+        "team",
+        "structured"
+      ],
+      "education_band": 3,
+      "education_route": "Common planning route: higher-secondary science with mathematics or an appropriate diploma, then relevant engineering study. Institution/state eligibility and lateral-entry rules vary.",
+      "entrance_exams": [
+        {
+          "name": "JEE Main",
+          "url": "https://jeemain.nta.nic.in/",
+          "note": "Some relevant programmes use this examination. Check current official notices and each institution; it is not a universal occupation requirement."
+        }
+      ],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would designs mechanical systems. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/17-2141.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        },
+        {
+          "title": "JEE Main official information",
+          "url": "https://jeemain.nta.nic.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/17-2141.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/17-2141.00",
+        "https://jeemain.nta.nic.in/"
+      ]
+    },
+    {
+      "slug": "electrical-engineer",
+      "title": "Electrical Engineer",
+      "onet_code": "17-2071.00",
+      "category": "Engineering",
+      "field": "Engineering",
+      "description": "Electrical Engineer: designs electrical systems; tests equipment; reviews technical results.",
+      "skills": [
+        "electrical systems",
+        "circuits",
+        "electronics",
+        "energy"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "designs electrical systems",
+        "tests equipment",
+        "reviews technical results"
+      ],
+      "growth": [],
+      "keywords": "machines electronics technical electrical systems design build maths circuits energy engineering",
+      "interests": [
+        "electrical systems",
+        "circuits",
+        "electronics",
+        "energy",
+        "engineering",
+        "design",
+        "maths",
+        "machines",
+        "build",
+        "technical"
+      ],
+      "activities": [
+        "designs electrical systems",
+        "tests equipment",
+        "reviews technical results"
+      ],
+      "work_preferences": [
+        "hands-on",
+        "team",
+        "structured"
+      ],
+      "education_band": 3,
+      "education_route": "Common planning route: higher-secondary science with mathematics or an appropriate diploma, then relevant engineering study. Institution/state eligibility and lateral-entry rules vary.",
+      "entrance_exams": [
+        {
+          "name": "JEE Main",
+          "url": "https://jeemain.nta.nic.in/",
+          "note": "Some relevant programmes use this examination. Check current official notices and each institution; it is not a universal occupation requirement."
+        }
+      ],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would designs electrical systems. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/17-2071.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        },
+        {
+          "title": "JEE Main official information",
+          "url": "https://jeemain.nta.nic.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/17-2071.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/17-2071.00",
+        "https://jeemain.nta.nic.in/"
+      ]
+    },
+    {
+      "slug": "chemical-engineer",
+      "title": "Chemical Engineer",
+      "onet_code": "17-2041.00",
+      "category": "Engineering",
+      "field": "Engineering",
+      "description": "Chemical Engineer: designs chemical processes; monitors production; improves process safety.",
+      "skills": [
+        "chemical processes",
+        "chemistry",
+        "materials",
+        "manufacturing"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "designs chemical processes",
+        "monitors production",
+        "improves process safety"
+      ],
+      "growth": [],
+      "keywords": "machines technical manufacturing design chemistry build maths chemical processes materials engineering",
+      "interests": [
+        "chemical processes",
+        "chemistry",
+        "materials",
+        "manufacturing",
+        "engineering",
+        "design",
+        "maths",
+        "machines",
+        "build",
+        "technical"
+      ],
+      "activities": [
+        "designs chemical processes",
+        "monitors production",
+        "improves process safety"
+      ],
+      "work_preferences": [
+        "hands-on",
+        "team",
+        "structured"
+      ],
+      "education_band": 3,
+      "education_route": "Common planning route: higher-secondary science with mathematics or an appropriate diploma, then relevant engineering study. Institution/state eligibility and lateral-entry rules vary.",
+      "entrance_exams": [
+        {
+          "name": "JEE Main",
+          "url": "https://jeemain.nta.nic.in/",
+          "note": "Some relevant programmes use this examination. Check current official notices and each institution; it is not a universal occupation requirement."
+        }
+      ],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would designs chemical processes. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/17-2041.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        },
+        {
+          "title": "JEE Main official information",
+          "url": "https://jeemain.nta.nic.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/17-2041.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/17-2041.00",
+        "https://jeemain.nta.nic.in/"
+      ]
+    },
+    {
+      "slug": "agricultural-engineer",
+      "title": "Agricultural Engineer",
+      "onet_code": "17-2021.00",
+      "category": "Engineering",
+      "field": "Engineering",
+      "description": "Agricultural Engineer: applies engineering to farm systems; evaluates equipment; conserves resources.",
+      "skills": [
+        "agricultural machinery",
+        "water",
+        "engineering",
+        "sustainability"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "applies engineering to farm systems",
+        "evaluates equipment",
+        "conserves resources"
+      ],
+      "growth": [],
+      "keywords": "water machines technical agricultural machinery sustainability design build maths engineering",
+      "interests": [
+        "agricultural machinery",
+        "water",
+        "engineering",
+        "sustainability",
+        "design",
+        "maths",
+        "machines",
+        "build",
+        "technical"
+      ],
+      "activities": [
+        "applies engineering to farm systems",
+        "evaluates equipment",
+        "conserves resources"
+      ],
+      "work_preferences": [
+        "hands-on",
+        "team",
+        "structured"
+      ],
+      "education_band": 3,
+      "education_route": "Common planning route: higher-secondary science with mathematics or an appropriate diploma, then relevant engineering study. Institution/state eligibility and lateral-entry rules vary.",
+      "entrance_exams": [
+        {
+          "name": "JEE Main",
+          "url": "https://jeemain.nta.nic.in/",
+          "note": "Some relevant programmes use this examination. Check current official notices and each institution; it is not a universal occupation requirement."
+        }
+      ],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would applies engineering to farm systems. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/17-2021.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        },
+        {
+          "title": "JEE Main official information",
+          "url": "https://jeemain.nta.nic.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/17-2021.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/17-2021.00",
+        "https://jeemain.nta.nic.in/"
+      ]
+    },
+    {
+      "slug": "architect",
+      "title": "Architect",
+      "onet_code": "17-1011.00",
+      "category": "Architecture & Built Environment",
+      "field": "Architecture & Built Environment",
+      "description": "Architect: plans building spaces; prepares drawings; coordinates project stakeholders.",
+      "skills": [
+        "architecture",
+        "spatial design",
+        "drawing",
+        "buildings"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "plans building spaces",
+        "prepares drawings",
+        "coordinates project stakeholders"
+      ],
+      "growth": [],
+      "keywords": "spatial design drawing cities spatial buildings architecture",
+      "interests": [
+        "architecture",
+        "spatial design",
+        "drawing",
+        "buildings",
+        "spatial",
+        "cities"
+      ],
+      "activities": [
+        "plans building spaces",
+        "prepares drawings",
+        "coordinates project stakeholders"
+      ],
+      "work_preferences": [
+        "creative",
+        "team",
+        "structured"
+      ],
+      "education_band": 3,
+      "education_route": "Architecture education and title/practice are regulated in India. Confirm recognised qualifications and current admission rules with the Council of Architecture and admitting institution.",
+      "entrance_exams": [
+        {
+          "name": "NATA",
+          "url": "https://coa.gov.in/index1.php?key=registration&lang=1&level=0&lid=4&linkid=3",
+          "note": "Some relevant programmes use this examination. Check current official notices and each institution; it is not a universal occupation requirement."
+        }
+      ],
+      "licensure": [
+        {
+          "label": "Council of Architecture registration is required to use the title and practise as an architect in India.",
+          "url": "https://coa.gov.in/index1.php?key=registration&lang=1&level=0&lid=4&linkid=3"
+        }
+      ],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would plans building spaces. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/17-1011.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        },
+        {
+          "title": "NATA official information",
+          "url": "https://coa.gov.in/index1.php?key=registration&lang=1&level=0&lid=4&linkid=3"
+        },
+        {
+          "title": "Regulator information",
+          "url": "https://coa.gov.in/index1.php?key=registration&lang=1&level=0&lid=4&linkid=3"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/17-1011.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/17-1011.00",
+        "https://coa.gov.in/index1.php?key=registration&lang=1&level=0&lid=4&linkid=3",
+        "https://coa.gov.in/index1.php?key=registration&lang=1&level=0&lid=4&linkid=3"
+      ]
+    },
+    {
+      "slug": "physician",
+      "title": "Physician",
+      "onet_code": "29-1215.00",
+      "category": "Medicine & Health",
+      "field": "Medicine & Health",
+      "description": "Physician: assesses health; diagnoses conditions; plans patient care.",
+      "skills": [
+        "medicine",
+        "biology",
+        "patient care",
+        "diagnosis"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "assesses health",
+        "diagnoses conditions",
+        "plans patient care"
+      ],
+      "growth": [],
+      "keywords": "health care biology patient care diagnosis medicine wellbeing patients",
+      "interests": [
+        "medicine",
+        "biology",
+        "patient care",
+        "diagnosis",
+        "health",
+        "care",
+        "patients",
+        "wellbeing"
+      ],
+      "activities": [
+        "assesses health",
+        "diagnoses conditions",
+        "plans patient care"
+      ],
+      "work_preferences": [
+        "people-facing",
+        "team",
+        "structured"
+      ],
+      "education_band": 4,
+      "education_route": "Health roles use different recognised programmes and regulators. Verify the exact course, entrance, internship and registration rules with the current regulator and institution.",
+      "entrance_exams": [
+        {
+          "name": "NEET-UG",
+          "url": "https://neet.nta.nic.in/",
+          "note": "Some relevant programmes use this examination. Check current official notices and each institution; it is not a universal occupation requirement."
+        }
+      ],
+      "licensure": [
+        {
+          "label": "Registration in a State Medical Register/National Medical Register is required to practise medicine in India.",
+          "url": "https://nmc.org.in/document-viewer/stream?download=1&file=https%3A%2F%2Fnmc.org.in%2FFAQ_NMCACT_pdf-1-1.pdf"
+        }
+      ],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would assesses health. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/29-1215.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        },
+        {
+          "title": "NEET-UG official information",
+          "url": "https://neet.nta.nic.in/"
+        },
+        {
+          "title": "Regulator information",
+          "url": "https://nmc.org.in/document-viewer/stream?download=1&file=https%3A%2F%2Fnmc.org.in%2FFAQ_NMCACT_pdf-1-1.pdf"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/29-1215.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/29-1215.00",
+        "https://neet.nta.nic.in/",
+        "https://nmc.org.in/document-viewer/stream?download=1&file=https%3A%2F%2Fnmc.org.in%2FFAQ_NMCACT_pdf-1-1.pdf"
+      ]
+    },
+    {
+      "slug": "registered-nurse",
+      "title": "Registered Nurse",
+      "onet_code": "29-1141.00",
+      "category": "Medicine & Health",
+      "field": "Medicine & Health",
+      "description": "Registered Nurse: assesses care needs; provides nursing care; explains care plans.",
+      "skills": [
+        "nursing",
+        "health",
+        "patient support",
+        "biology"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "assesses care needs",
+        "provides nursing care",
+        "explains care plans"
+      ],
+      "growth": [],
+      "keywords": "care health nursing biology patient support medicine wellbeing patients",
+      "interests": [
+        "nursing",
+        "health",
+        "patient support",
+        "biology",
+        "care",
+        "patients",
+        "medicine",
+        "wellbeing"
+      ],
+      "activities": [
+        "assesses care needs",
+        "provides nursing care",
+        "explains care plans"
+      ],
+      "work_preferences": [
+        "people-facing",
+        "team",
+        "structured"
+      ],
+      "education_band": 3,
+      "education_route": "Health roles use different recognised programmes and regulators. Verify the exact course, entrance, internship and registration rules with the current regulator and institution.",
+      "entrance_exams": [],
+      "licensure": [
+        {
+          "label": "Nursing programme recognition and registration are governed by INC/state nursing councils; check current programme and state rules.",
+          "url": "https://www.indiannursingcouncil.org/nursingprograms"
+        }
+      ],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would assesses care needs. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/29-1141.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        },
+        {
+          "title": "Regulator information",
+          "url": "https://www.indiannursingcouncil.org/nursingprograms"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/29-1141.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/29-1141.00",
+        "https://www.indiannursingcouncil.org/nursingprograms"
+      ]
+    },
+    {
+      "slug": "dentist",
+      "title": "Dentist",
+      "onet_code": "29-1021.00",
+      "category": "Medicine & Health",
+      "field": "Medicine & Health",
+      "description": "Dentist: examines oral health; plans treatment; supports prevention.",
+      "skills": [
+        "dentistry",
+        "oral health",
+        "biology",
+        "patient care"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "examines oral health",
+        "plans treatment",
+        "supports prevention"
+      ],
+      "growth": [],
+      "keywords": "health care dentistry biology oral health patient care medicine wellbeing patients",
+      "interests": [
+        "dentistry",
+        "oral health",
+        "biology",
+        "patient care",
+        "health",
+        "care",
+        "patients",
+        "medicine",
+        "wellbeing"
+      ],
+      "activities": [
+        "examines oral health",
+        "plans treatment",
+        "supports prevention"
+      ],
+      "work_preferences": [
+        "people-facing",
+        "team",
+        "structured"
+      ],
+      "education_band": 4,
+      "education_route": "Health roles use different recognised programmes and regulators. Verify the exact course, entrance, internship and registration rules with the current regulator and institution.",
+      "entrance_exams": [
+        {
+          "name": "NEET-UG",
+          "url": "https://neet.nta.nic.in/",
+          "note": "Some relevant programmes use this examination. Check current official notices and each institution; it is not a universal occupation requirement."
+        }
+      ],
+      "licensure": [
+        {
+          "label": "Check recognised qualifications and registration requirements with the National Dental Commission and relevant state authority. Its website indicates that it is in transition; verify current notices.",
+          "url": "https://dciindia.gov.in/"
+        }
+      ],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would examines oral health. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/29-1021.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        },
+        {
+          "title": "NEET-UG official information",
+          "url": "https://neet.nta.nic.in/"
+        },
+        {
+          "title": "Regulator information",
+          "url": "https://dciindia.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/29-1021.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/29-1021.00",
+        "https://neet.nta.nic.in/",
+        "https://dciindia.gov.in/"
+      ]
+    },
+    {
+      "slug": "pharmacist",
+      "title": "Pharmacist",
+      "onet_code": "29-1051.00",
+      "category": "Medicine & Health",
+      "field": "Medicine & Health",
+      "description": "Pharmacist: reviews medicines; supports safe use; communicates medicine information.",
+      "skills": [
+        "pharmacy",
+        "medicines",
+        "chemistry",
+        "patient safety"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "reviews medicines",
+        "supports safe use",
+        "communicates medicine information"
+      ],
+      "growth": [],
+      "keywords": "health care pharmacy chemistry medicines biology medicine patient safety wellbeing patients",
+      "interests": [
+        "pharmacy",
+        "medicines",
+        "chemistry",
+        "patient safety",
+        "health",
+        "care",
+        "biology",
+        "patients",
+        "medicine",
+        "wellbeing"
+      ],
+      "activities": [
+        "reviews medicines",
+        "supports safe use",
+        "communicates medicine information"
+      ],
+      "work_preferences": [
+        "people-facing",
+        "team",
+        "structured"
+      ],
+      "education_band": 3,
+      "education_route": "Health roles use different recognised programmes and regulators. Verify the exact course, entrance, internship and registration rules with the current regulator and institution.",
+      "entrance_exams": [],
+      "licensure": [
+        {
+          "label": "Check recognised qualifications and registration with the Pharmacy Council of India and relevant State Pharmacy Council.",
+          "url": "https://pci.nic.in/"
+        }
+      ],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would reviews medicines. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/29-1051.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        },
+        {
+          "title": "Regulator information",
+          "url": "https://pci.nic.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/29-1051.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/29-1051.00",
+        "https://pci.nic.in/"
+      ]
+    },
+    {
+      "slug": "physical-therapist",
+      "title": "Physical Therapist",
+      "onet_code": "29-1123.00",
+      "category": "Medicine & Health",
+      "field": "Medicine & Health",
+      "description": "Physical Therapist: assesses movement; plans rehabilitation; monitors progress.",
+      "skills": [
+        "rehabilitation",
+        "movement",
+        "anatomy",
+        "patient care"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "assesses movement",
+        "plans rehabilitation",
+        "monitors progress"
+      ],
+      "growth": [],
+      "keywords": "movement health care biology rehabilitation wellbeing patient care medicine anatomy patients",
+      "interests": [
+        "rehabilitation",
+        "movement",
+        "anatomy",
+        "patient care",
+        "health",
+        "care",
+        "biology",
+        "patients",
+        "medicine",
+        "wellbeing"
+      ],
+      "activities": [
+        "assesses movement",
+        "plans rehabilitation",
+        "monitors progress"
+      ],
+      "work_preferences": [
+        "people-facing",
+        "team",
+        "structured"
+      ],
+      "education_band": 3,
+      "education_route": "Health roles use different recognised programmes and regulators. Verify the exact course, entrance, internship and registration rules with the current regulator and institution.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would assesses movement. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/29-1123.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/29-1123.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/29-1123.00"
+      ]
+    },
+    {
+      "slug": "clinical-laboratory-technologist",
+      "title": "Clinical Laboratory Technologist",
+      "onet_code": "29-2011.00",
+      "category": "Medicine & Health",
+      "field": "Medicine & Health",
+      "description": "Clinical Laboratory Technologist: performs laboratory tests; handles specimens; records results.",
+      "skills": [
+        "laboratory",
+        "diagnostics",
+        "biology",
+        "pathology"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "performs laboratory tests",
+        "handles specimens",
+        "records results"
+      ],
+      "growth": [],
+      "keywords": "diagnostics health care patients biology medicine pathology wellbeing laboratory",
+      "interests": [
+        "laboratory",
+        "diagnostics",
+        "biology",
+        "pathology",
+        "health",
+        "care",
+        "patients",
+        "medicine",
+        "wellbeing"
+      ],
+      "activities": [
+        "performs laboratory tests",
+        "handles specimens",
+        "records results"
+      ],
+      "work_preferences": [
+        "people-facing",
+        "team",
+        "structured"
+      ],
+      "education_band": 3,
+      "education_route": "Health roles use different recognised programmes and regulators. Verify the exact course, entrance, internship and registration rules with the current regulator and institution.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would performs laboratory tests. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/29-2011.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/29-2011.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/29-2011.00"
+      ]
+    },
+    {
+      "slug": "veterinarian",
+      "title": "Veterinarian",
+      "onet_code": "29-1131.00",
+      "category": "Medicine & Health",
+      "field": "Medicine & Health",
+      "description": "Veterinarian: assesses animal health; provides veterinary care; advises on animal welfare.",
+      "skills": [
+        "animals",
+        "veterinary medicine",
+        "biology",
+        "public health"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "assesses animal health",
+        "provides veterinary care",
+        "advises on animal welfare"
+      ],
+      "growth": [],
+      "keywords": "animals health care veterinary medicine biology public health medicine wellbeing patients",
+      "interests": [
+        "animals",
+        "veterinary medicine",
+        "biology",
+        "public health",
+        "health",
+        "care",
+        "patients",
+        "medicine",
+        "wellbeing"
+      ],
+      "activities": [
+        "assesses animal health",
+        "provides veterinary care",
+        "advises on animal welfare"
+      ],
+      "work_preferences": [
+        "people-facing",
+        "team",
+        "structured"
+      ],
+      "education_band": 4,
+      "education_route": "Health roles use different recognised programmes and regulators. Verify the exact course, entrance, internship and registration rules with the current regulator and institution.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would assesses animal health. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/29-1131.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/29-1131.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/29-1131.00"
+      ]
+    },
+    {
+      "slug": "biochemist",
+      "title": "Biochemist",
+      "onet_code": "19-1021.00",
+      "category": "Science & Research",
+      "field": "Science & Research",
+      "description": "Biochemist: studies chemical processes in living systems; analyzes experimental data.",
+      "skills": [
+        "biochemistry",
+        "biology",
+        "chemistry",
+        "research"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "studies chemical processes in living systems",
+        "analyzes experimental data"
+      ],
+      "growth": [],
+      "keywords": "evidence environment chemistry biology biochemistry science data research laboratory",
+      "interests": [
+        "biochemistry",
+        "biology",
+        "chemistry",
+        "research",
+        "science",
+        "laboratory",
+        "data",
+        "evidence",
+        "environment"
+      ],
+      "activities": [
+        "studies chemical processes in living systems",
+        "analyzes experimental data"
+      ],
+      "work_preferences": [
+        "research",
+        "independent",
+        "hands-on"
+      ],
+      "education_band": 4,
+      "education_route": "A relevant science degree is a common starting point; research roles may call for postgraduate or doctoral study. The route varies by specialism and employer.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would studies chemical processes in living systems. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/19-1021.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/19-1021.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/19-1021.00"
+      ]
+    },
+    {
+      "slug": "microbiologist",
+      "title": "Microbiologist",
+      "onet_code": "19-1022.00",
+      "category": "Science & Research",
+      "field": "Science & Research",
+      "description": "Microbiologist: studies microorganisms; conducts laboratory work; reports findings.",
+      "skills": [
+        "microbiology",
+        "biology",
+        "laboratory",
+        "public health"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "studies microorganisms",
+        "conducts laboratory work",
+        "reports findings"
+      ],
+      "growth": [],
+      "keywords": "microbiology evidence environment science biology data public health research laboratory",
+      "interests": [
+        "microbiology",
+        "biology",
+        "laboratory",
+        "public health",
+        "science",
+        "research",
+        "data",
+        "evidence",
+        "environment"
+      ],
+      "activities": [
+        "studies microorganisms",
+        "conducts laboratory work",
+        "reports findings"
+      ],
+      "work_preferences": [
+        "research",
+        "independent",
+        "hands-on"
+      ],
+      "education_band": 4,
+      "education_route": "A relevant science degree is a common starting point; research roles may call for postgraduate or doctoral study. The route varies by specialism and employer.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would studies microorganisms. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/19-1022.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/19-1022.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/19-1022.00"
+      ]
+    },
+    {
+      "slug": "environmental-scientist",
+      "title": "Environmental Scientist",
+      "onet_code": "19-2041.00",
+      "category": "Science & Research",
+      "field": "Science & Research",
+      "description": "Environmental Scientist: studies environmental conditions; collects evidence; reports findings.",
+      "skills": [
+        "environment",
+        "climate",
+        "conservation",
+        "field research"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "studies environmental conditions",
+        "collects evidence",
+        "reports findings"
+      ],
+      "growth": [],
+      "keywords": "conservation climate environment evidence science field research data research laboratory",
+      "interests": [
+        "environment",
+        "climate",
+        "conservation",
+        "field research",
+        "science",
+        "research",
+        "laboratory",
+        "data",
+        "evidence"
+      ],
+      "activities": [
+        "studies environmental conditions",
+        "collects evidence",
+        "reports findings"
+      ],
+      "work_preferences": [
+        "research",
+        "independent",
+        "hands-on"
+      ],
+      "education_band": 3,
+      "education_route": "A relevant science degree is a common starting point; research roles may call for postgraduate or doctoral study. The route varies by specialism and employer.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would studies environmental conditions. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/19-2041.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/19-2041.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/19-2041.00"
+      ]
+    },
+    {
+      "slug": "chemist",
+      "title": "Chemist",
+      "onet_code": "19-2031.00",
+      "category": "Science & Research",
+      "field": "Science & Research",
+      "description": "Chemist: analyzes substances; conducts experiments; documents results.",
+      "skills": [
+        "chemistry",
+        "materials",
+        "laboratory",
+        "research"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "analyzes substances",
+        "conducts experiments",
+        "documents results"
+      ],
+      "growth": [],
+      "keywords": "evidence environment chemistry science data materials research laboratory",
+      "interests": [
+        "chemistry",
+        "materials",
+        "laboratory",
+        "research",
+        "science",
+        "data",
+        "evidence",
+        "environment"
+      ],
+      "activities": [
+        "analyzes substances",
+        "conducts experiments",
+        "documents results"
+      ],
+      "work_preferences": [
+        "research",
+        "independent",
+        "hands-on"
+      ],
+      "education_band": 3,
+      "education_route": "A relevant science degree is a common starting point; research roles may call for postgraduate or doctoral study. The route varies by specialism and employer.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would analyzes substances. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/19-2031.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/19-2031.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/19-2031.00"
+      ]
+    },
+    {
+      "slug": "physicist",
+      "title": "Physicist",
+      "onet_code": "19-2012.00",
+      "category": "Science & Research",
+      "field": "Science & Research",
+      "description": "Physicist: studies physical phenomena; uses mathematical models; reports research.",
+      "skills": [
+        "physics",
+        "mathematics",
+        "energy",
+        "research"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "studies physical phenomena",
+        "uses mathematical models",
+        "reports research"
+      ],
+      "growth": [],
+      "keywords": "physics evidence environment science mathematics data energy research laboratory",
+      "interests": [
+        "physics",
+        "mathematics",
+        "energy",
+        "research",
+        "science",
+        "laboratory",
+        "data",
+        "evidence",
+        "environment"
+      ],
+      "activities": [
+        "studies physical phenomena",
+        "uses mathematical models",
+        "reports research"
+      ],
+      "work_preferences": [
+        "research",
+        "independent",
+        "hands-on"
+      ],
+      "education_band": 4,
+      "education_route": "A relevant science degree is a common starting point; research roles may call for postgraduate or doctoral study. The route varies by specialism and employer.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would studies physical phenomena. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/19-2012.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/19-2012.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/19-2012.00"
+      ]
+    },
+    {
+      "slug": "statistician",
+      "title": "Statistician",
+      "onet_code": "15-2041.00",
+      "category": "Science & Research",
+      "field": "Science & Research",
+      "description": "Statistician: designs statistical analyses; interprets data; explains uncertainty.",
+      "skills": [
+        "statistics",
+        "mathematics",
+        "data",
+        "research"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "designs statistical analyses",
+        "interprets data",
+        "explains uncertainty"
+      ],
+      "growth": [],
+      "keywords": "statistics evidence environment science mathematics data research laboratory",
+      "interests": [
+        "statistics",
+        "mathematics",
+        "data",
+        "research",
+        "science",
+        "laboratory",
+        "evidence",
+        "environment"
+      ],
+      "activities": [
+        "designs statistical analyses",
+        "interprets data",
+        "explains uncertainty"
+      ],
+      "work_preferences": [
+        "research",
+        "independent",
+        "hands-on"
+      ],
+      "education_band": 3,
+      "education_route": "A relevant science degree is a common starting point; research roles may call for postgraduate or doctoral study. The route varies by specialism and employer.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would designs statistical analyses. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/15-2041.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/15-2041.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/15-2041.00"
+      ]
+    },
+    {
+      "slug": "accountant-and-auditor",
+      "title": "Accountant and Auditor",
+      "onet_code": "13-2011.00",
+      "category": "Commerce & Finance",
+      "field": "Commerce & Finance",
+      "description": "Accountant and Auditor: examines financial records; prepares reports; checks standards.",
+      "skills": [
+        "accounting",
+        "audit",
+        "tax",
+        "financial records"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "examines financial records",
+        "prepares reports",
+        "checks standards"
+      ],
+      "growth": [],
+      "keywords": "commerce finance financial records accounting business markets audit numbers tax",
+      "interests": [
+        "accounting",
+        "audit",
+        "tax",
+        "financial records",
+        "finance",
+        "commerce",
+        "business",
+        "numbers",
+        "markets"
+      ],
+      "activities": [
+        "examines financial records",
+        "prepares reports",
+        "checks standards"
+      ],
+      "work_preferences": [
+        "structured",
+        "independent",
+        "team"
+      ],
+      "education_band": 2,
+      "education_route": "Commerce, finance or quantitative study may be relevant. ICAI publishes the CA route; other roles vary by employer and institution.",
+      "entrance_exams": [
+        {
+          "name": "CA Foundation",
+          "url": "https://www.icai.org/post/foundation-nset",
+          "note": "Some relevant programmes use this examination. Check current official notices and each institution; it is not a universal occupation requirement."
+        }
+      ],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would examines financial records. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/13-2011.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        },
+        {
+          "title": "CA Foundation official information",
+          "url": "https://www.icai.org/post/foundation-nset"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/13-2011.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/13-2011.00",
+        "https://www.icai.org/post/foundation-nset"
+      ]
+    },
+    {
+      "slug": "financial-and-investment-analyst",
+      "title": "Financial and Investment Analyst",
+      "onet_code": "13-2051.00",
+      "category": "Commerce & Finance",
+      "field": "Commerce & Finance",
+      "description": "Financial and Investment Analyst: analyzes financial information; compares investments; explains findings.",
+      "skills": [
+        "finance",
+        "investment",
+        "markets",
+        "economics"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "analyzes financial information",
+        "compares investments",
+        "explains findings"
+      ],
+      "growth": [],
+      "keywords": "commerce investment finance markets accounting business economics numbers",
+      "interests": [
+        "finance",
+        "investment",
+        "markets",
+        "economics",
+        "accounting",
+        "commerce",
+        "business",
+        "numbers"
+      ],
+      "activities": [
+        "analyzes financial information",
+        "compares investments",
+        "explains findings"
+      ],
+      "work_preferences": [
+        "structured",
+        "independent",
+        "team"
+      ],
+      "education_band": 3,
+      "education_route": "Commerce, finance or quantitative study may be relevant. ICAI publishes the CA route; other roles vary by employer and institution.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would analyzes financial information. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/13-2051.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/13-2051.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/13-2051.00"
+      ]
+    },
+    {
+      "slug": "personal-financial-advisor",
+      "title": "Personal Financial Advisor",
+      "onet_code": "13-2052.00",
+      "category": "Commerce & Finance",
+      "field": "Commerce & Finance",
+      "description": "Personal Financial Advisor: discusses financial goals; explains options; prepares plans.",
+      "skills": [
+        "personal finance",
+        "investing",
+        "economics",
+        "client service"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "discusses financial goals",
+        "explains options",
+        "prepares plans"
+      ],
+      "growth": [],
+      "keywords": "commerce investing finance markets accounting business personal finance economics numbers client service",
+      "interests": [
+        "personal finance",
+        "investing",
+        "economics",
+        "client service",
+        "finance",
+        "accounting",
+        "commerce",
+        "business",
+        "numbers",
+        "markets"
+      ],
+      "activities": [
+        "discusses financial goals",
+        "explains options",
+        "prepares plans"
+      ],
+      "work_preferences": [
+        "structured",
+        "independent",
+        "team"
+      ],
+      "education_band": 3,
+      "education_route": "Commerce, finance or quantitative study may be relevant. ICAI publishes the CA route; other roles vary by employer and institution.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would discusses financial goals. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/13-2052.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/13-2052.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/13-2052.00"
+      ]
+    },
+    {
+      "slug": "actuary",
+      "title": "Actuary",
+      "onet_code": "15-2011.00",
+      "category": "Commerce & Finance",
+      "field": "Commerce & Finance",
+      "description": "Actuary: analyzes financial risk; applies statistical methods; explains assumptions.",
+      "skills": [
+        "actuarial mathematics",
+        "statistics",
+        "insurance",
+        "risk"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "analyzes financial risk",
+        "applies statistical methods",
+        "explains assumptions"
+      ],
+      "growth": [],
+      "keywords": "commerce finance statistics accounting business risk markets numbers insurance actuarial mathematics",
+      "interests": [
+        "actuarial mathematics",
+        "statistics",
+        "insurance",
+        "risk",
+        "finance",
+        "accounting",
+        "commerce",
+        "business",
+        "numbers",
+        "markets"
+      ],
+      "activities": [
+        "analyzes financial risk",
+        "applies statistical methods",
+        "explains assumptions"
+      ],
+      "work_preferences": [
+        "structured",
+        "independent",
+        "team"
+      ],
+      "education_band": 4,
+      "education_route": "Commerce, finance or quantitative study may be relevant. ICAI publishes the CA route; other roles vary by employer and institution.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would analyzes financial risk. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/15-2011.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/15-2011.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/15-2011.00"
+      ]
+    },
+    {
+      "slug": "financial-manager",
+      "title": "Financial Manager",
+      "onet_code": "11-3031.00",
+      "category": "Commerce & Finance",
+      "field": "Commerce & Finance",
+      "description": "Financial Manager: directs financial activities; reviews budgets; advises decision makers.",
+      "skills": [
+        "finance",
+        "budgeting",
+        "accounting",
+        "leadership"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "directs financial activities",
+        "reviews budgets",
+        "advises decision makers"
+      ],
+      "growth": [],
+      "keywords": "commerce leadership finance markets accounting business budgeting numbers",
+      "interests": [
+        "finance",
+        "budgeting",
+        "accounting",
+        "leadership",
+        "commerce",
+        "business",
+        "numbers",
+        "markets"
+      ],
+      "activities": [
+        "directs financial activities",
+        "reviews budgets",
+        "advises decision makers"
+      ],
+      "work_preferences": [
+        "structured",
+        "independent",
+        "team"
+      ],
+      "education_band": 4,
+      "education_route": "Commerce, finance or quantitative study may be relevant. ICAI publishes the CA route; other roles vary by employer and institution.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would directs financial activities. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/11-3031.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/11-3031.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/11-3031.00"
+      ]
+    },
+    {
+      "slug": "bookkeeping-clerk",
+      "title": "Bookkeeping Clerk",
+      "onet_code": "43-3031.00",
+      "category": "Commerce & Finance",
+      "field": "Commerce & Finance",
+      "description": "Bookkeeping Clerk: maintains financial records; classifies transactions; reconciles accounts.",
+      "skills": [
+        "bookkeeping",
+        "accounting",
+        "records",
+        "small business"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "maintains financial records",
+        "classifies transactions",
+        "reconciles accounts"
+      ],
+      "growth": [],
+      "keywords": "commerce bookkeeping finance markets small business accounting business records numbers",
+      "interests": [
+        "bookkeeping",
+        "accounting",
+        "records",
+        "small business",
+        "finance",
+        "commerce",
+        "business",
+        "numbers",
+        "markets"
+      ],
+      "activities": [
+        "maintains financial records",
+        "classifies transactions",
+        "reconciles accounts"
+      ],
+      "work_preferences": [
+        "structured",
+        "independent",
+        "team"
+      ],
+      "education_band": 1,
+      "education_route": "Commerce, finance or quantitative study may be relevant. ICAI publishes the CA route; other roles vary by employer and institution.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would maintains financial records. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/43-3031.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/43-3031.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/43-3031.00"
+      ]
+    },
+    {
+      "slug": "project-management-specialist",
+      "title": "Project Management Specialist",
+      "onet_code": "13-1082.00",
+      "category": "Management & Business",
+      "field": "Management & Business",
+      "description": "Project Management Specialist: coordinates project schedules; tracks work; communicates status.",
+      "skills": [
+        "planning",
+        "coordination",
+        "budgets",
+        "teamwork"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "coordinates project schedules",
+        "tracks work",
+        "communicates status"
+      ],
+      "growth": [],
+      "keywords": "management strategy budgets teamwork leadership people business operations planning coordination",
+      "interests": [
+        "planning",
+        "coordination",
+        "budgets",
+        "teamwork",
+        "management",
+        "leadership",
+        "business",
+        "operations",
+        "people",
+        "strategy"
+      ],
+      "activities": [
+        "coordinates project schedules",
+        "tracks work",
+        "communicates status"
+      ],
+      "work_preferences": [
+        "people-facing",
+        "team",
+        "structured"
+      ],
+      "education_band": 3,
+      "education_route": "Relevant study and work experience can help, but neither is a universal legal prerequisite. Confirm current employer or programme criteria.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would coordinates project schedules. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/13-1082.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/13-1082.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/13-1082.00"
+      ]
+    },
+    {
+      "slug": "human-resources-specialist",
+      "title": "Human Resources Specialist",
+      "onet_code": "13-1071.00",
+      "category": "Management & Business",
+      "field": "Management & Business",
+      "description": "Human Resources Specialist: supports recruitment; maintains employee information; explains procedures.",
+      "skills": [
+        "recruitment",
+        "employee relations",
+        "training",
+        "communication"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "supports recruitment",
+        "maintains employee information",
+        "explains procedures"
+      ],
+      "growth": [],
+      "keywords": "management strategy employee relations training leadership people business communication recruitment operations",
+      "interests": [
+        "recruitment",
+        "employee relations",
+        "training",
+        "communication",
+        "management",
+        "leadership",
+        "business",
+        "operations",
+        "people",
+        "strategy"
+      ],
+      "activities": [
+        "supports recruitment",
+        "maintains employee information",
+        "explains procedures"
+      ],
+      "work_preferences": [
+        "people-facing",
+        "team",
+        "structured"
+      ],
+      "education_band": 2,
+      "education_route": "Relevant study and work experience can help, but neither is a universal legal prerequisite. Confirm current employer or programme criteria.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would supports recruitment. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/13-1071.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/13-1071.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/13-1071.00"
+      ]
+    },
+    {
+      "slug": "marketing-manager",
+      "title": "Marketing Manager",
+      "onet_code": "11-2021.00",
+      "category": "Management & Business",
+      "field": "Management & Business",
+      "description": "Marketing Manager: plans marketing activity; studies audiences; evaluates outcomes.",
+      "skills": [
+        "marketing",
+        "consumer research",
+        "communication",
+        "strategy"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "plans marketing activity",
+        "studies audiences",
+        "evaluates outcomes"
+      ],
+      "growth": [],
+      "keywords": "marketing strategy management leadership people business communication operations consumer research",
+      "interests": [
+        "marketing",
+        "consumer research",
+        "communication",
+        "strategy",
+        "management",
+        "leadership",
+        "business",
+        "operations",
+        "people"
+      ],
+      "activities": [
+        "plans marketing activity",
+        "studies audiences",
+        "evaluates outcomes"
+      ],
+      "work_preferences": [
+        "people-facing",
+        "team",
+        "structured"
+      ],
+      "education_band": 4,
+      "education_route": "Relevant study and work experience can help, but neither is a universal legal prerequisite. Confirm current employer or programme criteria.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would plans marketing activity. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/11-2021.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/11-2021.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/11-2021.00"
+      ]
+    },
+    {
+      "slug": "management-analyst",
+      "title": "Management Analyst",
+      "onet_code": "13-1111.00",
+      "category": "Management & Business",
+      "field": "Management & Business",
+      "description": "Management Analyst: studies organizational practices; analyzes evidence; recommends improvements.",
+      "skills": [
+        "business analysis",
+        "operations",
+        "research",
+        "problem solving"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "studies organizational practices",
+        "analyzes evidence",
+        "recommends improvements"
+      ],
+      "growth": [],
+      "keywords": "management strategy business analysis leadership people business problem solving operations research",
+      "interests": [
+        "business analysis",
+        "operations",
+        "research",
+        "problem solving",
+        "management",
+        "leadership",
+        "business",
+        "people",
+        "strategy"
+      ],
+      "activities": [
+        "studies organizational practices",
+        "analyzes evidence",
+        "recommends improvements"
+      ],
+      "work_preferences": [
+        "people-facing",
+        "team",
+        "structured"
+      ],
+      "education_band": 3,
+      "education_route": "Relevant study and work experience can help, but neither is a universal legal prerequisite. Confirm current employer or programme criteria.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would studies organizational practices. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/13-1111.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/13-1111.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/13-1111.00"
+      ]
+    },
+    {
+      "slug": "lawyer",
+      "title": "Lawyer",
+      "onet_code": "23-1011.00",
+      "category": "Law & Public Service",
+      "field": "Law & Public Service",
+      "description": "Lawyer: advises clients; researches law; prepares legal documents.",
+      "skills": [
+        "law",
+        "legal research",
+        "advocacy",
+        "writing"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "advises clients",
+        "researches law",
+        "prepares legal documents"
+      ],
+      "growth": [],
+      "keywords": "legal research advocacy government public community policy law service writing justice",
+      "interests": [
+        "law",
+        "legal research",
+        "advocacy",
+        "writing",
+        "justice",
+        "government",
+        "policy",
+        "public",
+        "service",
+        "community"
+      ],
+      "activities": [
+        "advises clients",
+        "researches law",
+        "prepares legal documents"
+      ],
+      "work_preferences": [
+        "people-facing",
+        "research",
+        "structured"
+      ],
+      "education_band": 4,
+      "education_route": "Law has integrated and graduate-entry study routes. Court practice has separate Bar Council enrolment and AIBE rules. Public recruitment has its own official notices.",
+      "entrance_exams": [
+        {
+          "name": "CLAT",
+          "url": "https://consortiumofnlus.ac.in/clat-2027/",
+          "note": "Some relevant programmes use this examination. Check current official notices and each institution; it is not a universal occupation requirement."
+        }
+      ],
+      "licensure": [
+        {
+          "label": "Practice requires applicable State Bar Council enrolment and the Bar Council of India AIBE/certificate-of-practice process.",
+          "url": "https://www.barcouncilofindia.org/info/aibe-info"
+        }
+      ],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would advises clients. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/23-1011.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        },
+        {
+          "title": "CLAT official information",
+          "url": "https://consortiumofnlus.ac.in/clat-2027/"
+        },
+        {
+          "title": "Regulator information",
+          "url": "https://www.barcouncilofindia.org/info/aibe-info"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/23-1011.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/23-1011.00",
+        "https://consortiumofnlus.ac.in/clat-2027/",
+        "https://www.barcouncilofindia.org/info/aibe-info"
+      ]
+    },
+    {
+      "slug": "paralegal",
+      "title": "Paralegal",
+      "onet_code": "23-2011.00",
+      "category": "Law & Public Service",
+      "field": "Law & Public Service",
+      "description": "Paralegal: organizes case information; conducts legal research; prepares documents.",
+      "skills": [
+        "law",
+        "research",
+        "case files",
+        "writing"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "organizes case information",
+        "conducts legal research",
+        "prepares documents"
+      ],
+      "growth": [],
+      "keywords": "government public case files community policy law service writing research justice",
+      "interests": [
+        "law",
+        "research",
+        "case files",
+        "writing",
+        "justice",
+        "government",
+        "policy",
+        "public",
+        "service",
+        "community"
+      ],
+      "activities": [
+        "organizes case information",
+        "conducts legal research",
+        "prepares documents"
+      ],
+      "work_preferences": [
+        "people-facing",
+        "research",
+        "structured"
+      ],
+      "education_band": 2,
+      "education_route": "Law has integrated and graduate-entry study routes. Court practice has separate Bar Council enrolment and AIBE rules. Public recruitment has its own official notices.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would organizes case information. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/23-2011.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/23-2011.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/23-2011.00"
+      ]
+    },
+    {
+      "slug": "police-officer",
+      "title": "Police Officer",
+      "onet_code": "33-3051.00",
+      "category": "Law & Public Service",
+      "field": "Law & Public Service",
+      "description": "Police Officer: responds to incidents; protects people and property; documents actions.",
+      "skills": [
+        "public safety",
+        "community",
+        "justice",
+        "service"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "responds to incidents",
+        "protects people and property",
+        "documents actions"
+      ],
+      "growth": [],
+      "keywords": "government public community public safety policy law service justice",
+      "interests": [
+        "public safety",
+        "community",
+        "justice",
+        "service",
+        "law",
+        "government",
+        "policy",
+        "public"
+      ],
+      "activities": [
+        "responds to incidents",
+        "protects people and property",
+        "documents actions"
+      ],
+      "work_preferences": [
+        "people-facing",
+        "research",
+        "structured"
+      ],
+      "education_band": 2,
+      "education_route": "Law has integrated and graduate-entry study routes. Court practice has separate Bar Council enrolment and AIBE rules. Public recruitment has its own official notices.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would responds to incidents. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/33-3051.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/33-3051.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/33-3051.00"
+      ]
+    },
+    {
+      "slug": "administrative-services-manager",
+      "title": "Administrative Services Manager",
+      "onet_code": "11-3012.00",
+      "category": "Law & Public Service",
+      "field": "Law & Public Service",
+      "description": "Administrative Services Manager: coordinates administrative services; organizes resources; improves procedures.",
+      "skills": [
+        "administration",
+        "operations",
+        "public service",
+        "leadership"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "coordinates administrative services",
+        "organizes resources",
+        "improves procedures"
+      ],
+      "growth": [],
+      "keywords": "public service leadership government public community operations policy law service administration justice",
+      "interests": [
+        "administration",
+        "operations",
+        "public service",
+        "leadership",
+        "law",
+        "justice",
+        "government",
+        "policy",
+        "public",
+        "service",
+        "community"
+      ],
+      "activities": [
+        "coordinates administrative services",
+        "organizes resources",
+        "improves procedures"
+      ],
+      "work_preferences": [
+        "people-facing",
+        "research",
+        "structured"
+      ],
+      "education_band": 3,
+      "education_route": "Law has integrated and graduate-entry study routes. Court practice has separate Bar Council enrolment and AIBE rules. Public recruitment has its own official notices.",
+      "entrance_exams": [
+        {
+          "name": "UPSC Civil Services",
+          "url": "https://upsc.gov.in/",
+          "note": "Some relevant programmes use this examination. Check current official notices and each institution; it is not a universal occupation requirement."
+        }
+      ],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would coordinates administrative services. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/11-3012.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        },
+        {
+          "title": "UPSC Civil Services official information",
+          "url": "https://upsc.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/11-3012.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/11-3012.00",
+        "https://upsc.gov.in/"
+      ]
+    },
+    {
+      "slug": "graphic-designer",
+      "title": "Graphic Designer",
+      "onet_code": "27-1024.00",
+      "category": "Design, Arts & Media",
+      "field": "Design, Arts & Media",
+      "description": "Graphic Designer: develops visual concepts; prepares layouts; presents design work.",
+      "skills": [
+        "visual design",
+        "illustration",
+        "branding",
+        "communication"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "develops visual concepts",
+        "prepares layouts",
+        "presents design work"
+      ],
+      "growth": [],
+      "keywords": "writing visual design design communication art creative branding visual storytelling illustration media",
+      "interests": [
+        "visual design",
+        "illustration",
+        "branding",
+        "communication",
+        "design",
+        "art",
+        "media",
+        "writing",
+        "visual",
+        "storytelling",
+        "creative"
+      ],
+      "activities": [
+        "develops visual concepts",
+        "prepares layouts",
+        "presents design work"
+      ],
+      "work_preferences": [
+        "creative",
+        "independent",
+        "team"
+      ],
+      "education_band": 2,
+      "education_route": "Degrees, diplomas, apprenticeships and portfolios are possible routes. Entrance exams are programme-specific; verify each institution's current notice.",
+      "entrance_exams": [
+        {
+          "name": "NID DAT",
+          "url": "https://admissions.nid.edu/",
+          "note": "Some relevant programmes use this examination. Check current official notices and each institution; it is not a universal occupation requirement."
+        }
+      ],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would develops visual concepts. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/27-1024.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        },
+        {
+          "title": "NID DAT official information",
+          "url": "https://admissions.nid.edu/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/27-1024.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/27-1024.00",
+        "https://admissions.nid.edu/"
+      ]
+    },
+    {
+      "slug": "interior-designer",
+      "title": "Interior Designer",
+      "onet_code": "27-1025.00",
+      "category": "Design, Arts & Media",
+      "field": "Design, Arts & Media",
+      "description": "Interior Designer: plans interior spaces; selects furnishings and materials; communicates concepts.",
+      "skills": [
+        "interior design",
+        "spatial planning",
+        "materials",
+        "architecture"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "plans interior spaces",
+        "selects furnishings and materials",
+        "communicates concepts"
+      ],
+      "growth": [],
+      "keywords": "writing spatial planning design interior design art creative architecture materials visual storytelling media",
+      "interests": [
+        "interior design",
+        "spatial planning",
+        "materials",
+        "architecture",
+        "design",
+        "art",
+        "media",
+        "writing",
+        "visual",
+        "storytelling",
+        "creative"
+      ],
+      "activities": [
+        "plans interior spaces",
+        "selects furnishings and materials",
+        "communicates concepts"
+      ],
+      "work_preferences": [
+        "creative",
+        "independent",
+        "team"
+      ],
+      "education_band": 2,
+      "education_route": "Degrees, diplomas, apprenticeships and portfolios are possible routes. Entrance exams are programme-specific; verify each institution's current notice.",
+      "entrance_exams": [
+        {
+          "name": "NID DAT",
+          "url": "https://admissions.nid.edu/",
+          "note": "Some relevant programmes use this examination. Check current official notices and each institution; it is not a universal occupation requirement."
+        }
+      ],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would plans interior spaces. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/27-1025.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        },
+        {
+          "title": "NID DAT official information",
+          "url": "https://admissions.nid.edu/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/27-1025.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/27-1025.00",
+        "https://admissions.nid.edu/"
+      ]
+    },
+    {
+      "slug": "fashion-designer",
+      "title": "Fashion Designer",
+      "onet_code": "27-1022.00",
+      "category": "Design, Arts & Media",
+      "field": "Design, Arts & Media",
+      "description": "Fashion Designer: develops apparel concepts; creates design representations; reviews samples.",
+      "skills": [
+        "fashion",
+        "textiles",
+        "drawing",
+        "product design"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "develops apparel concepts",
+        "creates design representations",
+        "reviews samples"
+      ],
+      "growth": [],
+      "keywords": "writing drawing textiles design product design creative media art visual storytelling fashion",
+      "interests": [
+        "fashion",
+        "textiles",
+        "drawing",
+        "product design",
+        "design",
+        "art",
+        "media",
+        "writing",
+        "visual",
+        "storytelling",
+        "creative"
+      ],
+      "activities": [
+        "develops apparel concepts",
+        "creates design representations",
+        "reviews samples"
+      ],
+      "work_preferences": [
+        "creative",
+        "independent",
+        "team"
+      ],
+      "education_band": 2,
+      "education_route": "Degrees, diplomas, apprenticeships and portfolios are possible routes. Entrance exams are programme-specific; verify each institution's current notice.",
+      "entrance_exams": [
+        {
+          "name": "NID DAT",
+          "url": "https://admissions.nid.edu/",
+          "note": "Some relevant programmes use this examination. Check current official notices and each institution; it is not a universal occupation requirement."
+        }
+      ],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would develops apparel concepts. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/27-1022.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        },
+        {
+          "title": "NID DAT official information",
+          "url": "https://admissions.nid.edu/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/27-1022.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/27-1022.00",
+        "https://admissions.nid.edu/"
+      ]
+    },
+    {
+      "slug": "web-and-digital-interface-designer",
+      "title": "Web and Digital Interface Designer",
+      "onet_code": "15-1255.00",
+      "category": "Design, Arts & Media",
+      "field": "Design, Arts & Media",
+      "description": "Web and Digital Interface Designer: designs interface layouts; prototypes interactions; considers user needs.",
+      "skills": [
+        "digital design",
+        "interaction",
+        "accessibility",
+        "visual design"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "designs interface layouts",
+        "prototypes interactions",
+        "considers user needs"
+      ],
+      "growth": [],
+      "keywords": "accessibility writing visual design digital design interaction design creative art visual storytelling media",
+      "interests": [
+        "digital design",
+        "interaction",
+        "accessibility",
+        "visual design",
+        "design",
+        "art",
+        "media",
+        "writing",
+        "visual",
+        "storytelling",
+        "creative"
+      ],
+      "activities": [
+        "designs interface layouts",
+        "prototypes interactions",
+        "considers user needs"
+      ],
+      "work_preferences": [
+        "creative",
+        "independent",
+        "team"
+      ],
+      "education_band": 2,
+      "education_route": "Degrees, diplomas, apprenticeships and portfolios are possible routes. Entrance exams are programme-specific; verify each institution's current notice.",
+      "entrance_exams": [
+        {
+          "name": "UCEED",
+          "url": "https://www.uceed.iitb.ac.in/",
+          "note": "Some relevant programmes use this examination. Check current official notices and each institution; it is not a universal occupation requirement."
+        }
+      ],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would designs interface layouts. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/15-1255.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        },
+        {
+          "title": "UCEED official information",
+          "url": "https://www.uceed.iitb.ac.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/15-1255.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/15-1255.00",
+        "https://www.uceed.iitb.ac.in/"
+      ]
+    },
+    {
+      "slug": "photographer",
+      "title": "Photographer",
+      "onet_code": "27-4021.00",
+      "category": "Design, Arts & Media",
+      "field": "Design, Arts & Media",
+      "description": "Photographer: creates photographs; prepares equipment; selects and edits images.",
+      "skills": [
+        "photography",
+        "visual storytelling",
+        "media",
+        "art"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "creates photographs",
+        "prepares equipment",
+        "selects and edits images"
+      ],
+      "growth": [],
+      "keywords": "writing visual storytelling design creative photography art visual storytelling media",
+      "interests": [
+        "photography",
+        "visual storytelling",
+        "media",
+        "art",
+        "design",
+        "writing",
+        "visual",
+        "storytelling",
+        "creative"
+      ],
+      "activities": [
+        "creates photographs",
+        "prepares equipment",
+        "selects and edits images"
+      ],
+      "work_preferences": [
+        "creative",
+        "independent",
+        "team"
+      ],
+      "education_band": 1,
+      "education_route": "Degrees, diplomas, apprenticeships and portfolios are possible routes. Entrance exams are programme-specific; verify each institution's current notice.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would creates photographs. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/27-4021.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/27-4021.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/27-4021.00"
+      ]
+    },
+    {
+      "slug": "writer-and-author",
+      "title": "Writer and Author",
+      "onet_code": "27-3043.00",
+      "category": "Design, Arts & Media",
+      "field": "Design, Arts & Media",
+      "description": "Writer and Author: researches subjects; drafts and revises written material; communicates ideas.",
+      "skills": [
+        "writing",
+        "storytelling",
+        "language",
+        "research"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "researches subjects",
+        "drafts and revises written material",
+        "communicates ideas"
+      ],
+      "growth": [],
+      "keywords": "visual language design creative art writing research storytelling media",
+      "interests": [
+        "writing",
+        "storytelling",
+        "language",
+        "research",
+        "design",
+        "art",
+        "media",
+        "visual",
+        "creative"
+      ],
+      "activities": [
+        "researches subjects",
+        "drafts and revises written material",
+        "communicates ideas"
+      ],
+      "work_preferences": [
+        "creative",
+        "independent",
+        "team"
+      ],
+      "education_band": 1,
+      "education_route": "Degrees, diplomas, apprenticeships and portfolios are possible routes. Entrance exams are programme-specific; verify each institution's current notice.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would researches subjects. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/27-3043.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/27-3043.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/27-3043.00"
+      ]
+    },
+    {
+      "slug": "reporter-and-correspondent",
+      "title": "Reporter and Correspondent",
+      "onet_code": "27-3023.00",
+      "category": "Design, Arts & Media",
+      "field": "Design, Arts & Media",
+      "description": "Reporter and Correspondent: gathers information; verifies facts; prepares news reports.",
+      "skills": [
+        "journalism",
+        "current affairs",
+        "interviewing",
+        "writing"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "gathers information",
+        "verifies facts",
+        "prepares news reports"
+      ],
+      "growth": [],
+      "keywords": "design creative current affairs art interviewing journalism writing visual storytelling media",
+      "interests": [
+        "journalism",
+        "current affairs",
+        "interviewing",
+        "writing",
+        "design",
+        "art",
+        "media",
+        "visual",
+        "storytelling",
+        "creative"
+      ],
+      "activities": [
+        "gathers information",
+        "verifies facts",
+        "prepares news reports"
+      ],
+      "work_preferences": [
+        "creative",
+        "independent",
+        "team"
+      ],
+      "education_band": 2,
+      "education_route": "Degrees, diplomas, apprenticeships and portfolios are possible routes. Entrance exams are programme-specific; verify each institution's current notice.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would gathers information. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/27-3023.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/27-3023.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/27-3023.00"
+      ]
+    },
+    {
+      "slug": "actor",
+      "title": "Actor",
+      "onet_code": "27-2011.00",
+      "category": "Design, Arts & Media",
+      "field": "Design, Arts & Media",
+      "description": "Actor: interprets roles; rehearses; performs for audiences or recordings.",
+      "skills": [
+        "performance",
+        "storytelling",
+        "theatre",
+        "film"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "interprets roles",
+        "rehearses",
+        "performs for audiences or recordings"
+      ],
+      "growth": [],
+      "keywords": "writing theatre design creative film art visual storytelling performance media",
+      "interests": [
+        "performance",
+        "storytelling",
+        "theatre",
+        "film",
+        "design",
+        "art",
+        "media",
+        "writing",
+        "visual",
+        "creative"
+      ],
+      "activities": [
+        "interprets roles",
+        "rehearses",
+        "performs for audiences or recordings"
+      ],
+      "work_preferences": [
+        "creative",
+        "independent",
+        "team"
+      ],
+      "education_band": 1,
+      "education_route": "Degrees, diplomas, apprenticeships and portfolios are possible routes. Entrance exams are programme-specific; verify each institution's current notice.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would interprets roles. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/27-2011.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/27-2011.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/27-2011.00"
+      ]
+    },
+    {
+      "slug": "film-and-video-editor",
+      "title": "Film and Video Editor",
+      "onet_code": "27-4032.00",
+      "category": "Design, Arts & Media",
+      "field": "Design, Arts & Media",
+      "description": "Film and Video Editor: selects and arranges footage; shapes sequences; prepares video.",
+      "skills": [
+        "film",
+        "editing",
+        "storytelling",
+        "media"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "selects and arranges footage",
+        "shapes sequences",
+        "prepares video"
+      ],
+      "growth": [],
+      "keywords": "writing storytelling design creative film art visual editing media",
+      "interests": [
+        "film",
+        "editing",
+        "storytelling",
+        "media",
+        "design",
+        "art",
+        "writing",
+        "visual",
+        "creative"
+      ],
+      "activities": [
+        "selects and arranges footage",
+        "shapes sequences",
+        "prepares video"
+      ],
+      "work_preferences": [
+        "creative",
+        "independent",
+        "team"
+      ],
+      "education_band": 2,
+      "education_route": "Degrees, diplomas, apprenticeships and portfolios are possible routes. Entrance exams are programme-specific; verify each institution's current notice.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would selects and arranges footage. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/27-4032.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/27-4032.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/27-4032.00"
+      ]
+    },
+    {
+      "slug": "preschool-teacher",
+      "title": "Preschool Teacher",
+      "onet_code": "25-2011.00",
+      "category": "Education & Training",
+      "field": "Education & Training",
+      "description": "Preschool Teacher: plans activities; supports child learning; communicates with families.",
+      "skills": [
+        "early childhood",
+        "teaching",
+        "child development",
+        "care"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "plans activities",
+        "supports child learning",
+        "communicates with families"
+      ],
+      "growth": [],
+      "keywords": "care children learning early childhood mentoring child development teaching education",
+      "interests": [
+        "early childhood",
+        "teaching",
+        "child development",
+        "care",
+        "education",
+        "learning",
+        "children",
+        "mentoring"
+      ],
+      "activities": [
+        "plans activities",
+        "supports child learning",
+        "communicates with families"
+      ],
+      "work_preferences": [
+        "people-facing",
+        "team",
+        "structured"
+      ],
+      "education_band": 2,
+      "education_route": "Teacher qualifications depend on learner age, institution and role. Check NCTE and the recruiting authority for recognised qualifications and any TET requirement.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would plans activities. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/25-2011.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/25-2011.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/25-2011.00"
+      ]
+    },
+    {
+      "slug": "elementary-school-teacher",
+      "title": "Elementary School Teacher",
+      "onet_code": "25-2021.00",
+      "category": "Education & Training",
+      "field": "Education & Training",
+      "description": "Elementary School Teacher: plans lessons; teaches foundational subjects; assesses learning.",
+      "skills": [
+        "teaching",
+        "children",
+        "learning",
+        "community"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "plans lessons",
+        "teaches foundational subjects",
+        "assesses learning"
+      ],
+      "growth": [],
+      "keywords": "children learning mentoring community teaching education",
+      "interests": [
+        "teaching",
+        "children",
+        "learning",
+        "community",
+        "education",
+        "mentoring"
+      ],
+      "activities": [
+        "plans lessons",
+        "teaches foundational subjects",
+        "assesses learning"
+      ],
+      "work_preferences": [
+        "people-facing",
+        "team",
+        "structured"
+      ],
+      "education_band": 3,
+      "education_route": "Teacher qualifications depend on learner age, institution and role. Check NCTE and the recruiting authority for recognised qualifications and any TET requirement.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would plans lessons. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/25-2021.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/25-2021.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/25-2021.00"
+      ]
+    },
+    {
+      "slug": "secondary-school-teacher",
+      "title": "Secondary School Teacher",
+      "onet_code": "25-2031.00",
+      "category": "Education & Training",
+      "field": "Education & Training",
+      "description": "Secondary School Teacher: teaches a subject; prepares activities; assesses students.",
+      "skills": [
+        "teaching",
+        "subject learning",
+        "mentoring",
+        "education"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "teaches a subject",
+        "prepares activities",
+        "assesses students"
+      ],
+      "growth": [],
+      "keywords": "children learning mentoring subject learning teaching education",
+      "interests": [
+        "teaching",
+        "subject learning",
+        "mentoring",
+        "education",
+        "learning",
+        "children"
+      ],
+      "activities": [
+        "teaches a subject",
+        "prepares activities",
+        "assesses students"
+      ],
+      "work_preferences": [
+        "people-facing",
+        "team",
+        "structured"
+      ],
+      "education_band": 3,
+      "education_route": "Teacher qualifications depend on learner age, institution and role. Check NCTE and the recruiting authority for recognised qualifications and any TET requirement.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would teaches a subject. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/25-2031.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/25-2031.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/25-2031.00"
+      ]
+    },
+    {
+      "slug": "postsecondary-teacher",
+      "title": "Postsecondary Teacher",
+      "onet_code": "25-1081.00",
+      "category": "Education & Training",
+      "field": "Education & Training",
+      "description": "Postsecondary Teacher: teaches postsecondary learners; prepares course material; may conduct research.",
+      "skills": [
+        "higher education",
+        "research",
+        "teaching",
+        "subject expertise"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "teaches postsecondary learners",
+        "prepares course material",
+        "may conduct research"
+      ],
+      "growth": [],
+      "keywords": "children learning subject expertise mentoring teaching education research higher education",
+      "interests": [
+        "higher education",
+        "research",
+        "teaching",
+        "subject expertise",
+        "education",
+        "learning",
+        "children",
+        "mentoring"
+      ],
+      "activities": [
+        "teaches postsecondary learners",
+        "prepares course material",
+        "may conduct research"
+      ],
+      "work_preferences": [
+        "people-facing",
+        "team",
+        "structured"
+      ],
+      "education_band": 4,
+      "education_route": "Teacher qualifications depend on learner age, institution and role. Check NCTE and the recruiting authority for recognised qualifications and any TET requirement.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would teaches postsecondary learners. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/25-1081.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/25-1081.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/25-1081.00"
+      ]
+    },
+    {
+      "slug": "special-education-teacher",
+      "title": "Special Education Teacher",
+      "onet_code": "25-2056.00",
+      "category": "Education & Training",
+      "field": "Education & Training",
+      "description": "Special Education Teacher: adapts instruction; supports individual learning needs; monitors progress.",
+      "skills": [
+        "inclusive education",
+        "teaching",
+        "learning support",
+        "child development"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "adapts instruction",
+        "supports individual learning needs",
+        "monitors progress"
+      ],
+      "growth": [],
+      "keywords": "learning support children learning mentoring child development teaching education inclusive education",
+      "interests": [
+        "inclusive education",
+        "teaching",
+        "learning support",
+        "child development",
+        "education",
+        "learning",
+        "children",
+        "mentoring"
+      ],
+      "activities": [
+        "adapts instruction",
+        "supports individual learning needs",
+        "monitors progress"
+      ],
+      "work_preferences": [
+        "people-facing",
+        "team",
+        "structured"
+      ],
+      "education_band": 3,
+      "education_route": "Teacher qualifications depend on learner age, institution and role. Check NCTE and the recruiting authority for recognised qualifications and any TET requirement.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would adapts instruction. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/25-2056.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/25-2056.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/25-2056.00"
+      ]
+    },
+    {
+      "slug": "farmer-and-agricultural-manager",
+      "title": "Farmer and Agricultural Manager",
+      "onet_code": "11-9013.00",
+      "category": "Agriculture & Environment",
+      "field": "Agriculture & Environment",
+      "description": "Farmer and Agricultural Manager: plans farm operations; manages resources; produces agricultural goods.",
+      "skills": [
+        "farming",
+        "crops",
+        "livestock",
+        "agricultural operations"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "plans farm operations",
+        "manages resources",
+        "produces agricultural goods"
+      ],
+      "growth": [],
+      "keywords": "agricultural operations animals soil plants environment farming agriculture crops livestock",
+      "interests": [
+        "farming",
+        "crops",
+        "livestock",
+        "agricultural operations",
+        "agriculture",
+        "plants",
+        "soil",
+        "environment",
+        "animals"
+      ],
+      "activities": [
+        "plans farm operations",
+        "manages resources",
+        "produces agricultural goods"
+      ],
+      "work_preferences": [
+        "field",
+        "hands-on",
+        "independent"
+      ],
+      "education_band": 1,
+      "education_route": "Routes range from vocational and field training to science or engineering degrees. Confirm institution, employer and state-specific requirements.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would plans farm operations. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/11-9013.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/11-9013.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/11-9013.00"
+      ]
+    },
+    {
+      "slug": "soil-and-plant-scientist",
+      "title": "Soil and Plant Scientist",
+      "onet_code": "19-1013.00",
+      "category": "Agriculture & Environment",
+      "field": "Agriculture & Environment",
+      "description": "Soil and Plant Scientist: studies soil and plant systems; conducts field or lab research; reports results.",
+      "skills": [
+        "soil",
+        "plants",
+        "agriculture",
+        "research"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "studies soil and plant systems",
+        "conducts field or lab research",
+        "reports results"
+      ],
+      "growth": [],
+      "keywords": "animals soil plants environment farming agriculture research",
+      "interests": [
+        "soil",
+        "plants",
+        "agriculture",
+        "research",
+        "farming",
+        "environment",
+        "animals"
+      ],
+      "activities": [
+        "studies soil and plant systems",
+        "conducts field or lab research",
+        "reports results"
+      ],
+      "work_preferences": [
+        "field",
+        "hands-on",
+        "independent"
+      ],
+      "education_band": 3,
+      "education_route": "Routes range from vocational and field training to science or engineering degrees. Confirm institution, employer and state-specific requirements.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would studies soil and plant systems. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/19-1013.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/19-1013.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/19-1013.00"
+      ]
+    },
+    {
+      "slug": "food-scientist-and-technologist",
+      "title": "Food Scientist and Technologist",
+      "onet_code": "19-1012.00",
+      "category": "Agriculture & Environment",
+      "field": "Agriculture & Environment",
+      "description": "Food Scientist and Technologist: studies food products and processes; analyzes quality; documents findings.",
+      "skills": [
+        "food science",
+        "processing",
+        "quality",
+        "chemistry"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "studies food products and processes",
+        "analyzes quality",
+        "documents findings"
+      ],
+      "growth": [],
+      "keywords": "food science animals soil plants environment chemistry farming agriculture quality processing",
+      "interests": [
+        "food science",
+        "processing",
+        "quality",
+        "chemistry",
+        "agriculture",
+        "farming",
+        "plants",
+        "soil",
+        "environment",
+        "animals"
+      ],
+      "activities": [
+        "studies food products and processes",
+        "analyzes quality",
+        "documents findings"
+      ],
+      "work_preferences": [
+        "field",
+        "hands-on",
+        "independent"
+      ],
+      "education_band": 3,
+      "education_route": "Routes range from vocational and field training to science or engineering degrees. Confirm institution, employer and state-specific requirements.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would studies food products and processes. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/19-1012.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/19-1012.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/19-1012.00"
+      ]
+    },
+    {
+      "slug": "lodging-manager",
+      "title": "Lodging Manager",
+      "onet_code": "11-9081.00",
+      "category": "Hospitality & Tourism",
+      "field": "Hospitality & Tourism",
+      "description": "Lodging Manager: coordinates lodging operations; supports guest service; organizes staff work.",
+      "skills": [
+        "hospitality",
+        "travel",
+        "customer service",
+        "operations"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "coordinates lodging operations",
+        "supports guest service",
+        "organizes staff work"
+      ],
+      "growth": [],
+      "keywords": "customer service food tourism operations hospitality service travel events",
+      "interests": [
+        "hospitality",
+        "travel",
+        "customer service",
+        "operations",
+        "food",
+        "tourism",
+        "events",
+        "service"
+      ],
+      "activities": [
+        "coordinates lodging operations",
+        "supports guest service",
+        "organizes staff work"
+      ],
+      "work_preferences": [
+        "people-facing",
+        "team",
+        "hands-on"
+      ],
+      "education_band": 2,
+      "education_route": "Vocational training, apprenticeships, diplomas and degrees are possible routes; requirements vary by role and employer.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would coordinates lodging operations. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/11-9081.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/11-9081.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/11-9081.00"
+      ]
+    },
+    {
+      "slug": "chef-and-head-cook",
+      "title": "Chef and Head Cook",
+      "onet_code": "35-1011.00",
+      "category": "Hospitality & Tourism",
+      "field": "Hospitality & Tourism",
+      "description": "Chef and Head Cook: prepares food; coordinates kitchen work; maintains product quality.",
+      "skills": [
+        "cooking",
+        "food",
+        "kitchen operations",
+        "hospitality"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "prepares food",
+        "coordinates kitchen work",
+        "maintains product quality"
+      ],
+      "growth": [],
+      "keywords": "food tourism kitchen operations hospitality service travel cooking events",
+      "interests": [
+        "cooking",
+        "food",
+        "kitchen operations",
+        "hospitality",
+        "travel",
+        "tourism",
+        "events",
+        "service"
+      ],
+      "activities": [
+        "prepares food",
+        "coordinates kitchen work",
+        "maintains product quality"
+      ],
+      "work_preferences": [
+        "people-facing",
+        "team",
+        "hands-on"
+      ],
+      "education_band": 1,
+      "education_route": "Vocational training, apprenticeships, diplomas and degrees are possible routes; requirements vary by role and employer.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would prepares food. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/35-1011.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/35-1011.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/35-1011.00"
+      ]
+    },
+    {
+      "slug": "meeting-and-event-planner",
+      "title": "Meeting and Event Planner",
+      "onet_code": "13-1121.00",
+      "category": "Hospitality & Tourism",
+      "field": "Hospitality & Tourism",
+      "description": "Meeting and Event Planner: coordinates event details; manages schedules; works with clients and suppliers.",
+      "skills": [
+        "events",
+        "planning",
+        "hospitality",
+        "communication"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "coordinates event details",
+        "manages schedules",
+        "works with clients and suppliers"
+      ],
+      "growth": [],
+      "keywords": "food tourism communication planning hospitality service travel events",
+      "interests": [
+        "events",
+        "planning",
+        "hospitality",
+        "communication",
+        "food",
+        "travel",
+        "tourism",
+        "service"
+      ],
+      "activities": [
+        "coordinates event details",
+        "manages schedules",
+        "works with clients and suppliers"
+      ],
+      "work_preferences": [
+        "people-facing",
+        "team",
+        "hands-on"
+      ],
+      "education_band": 2,
+      "education_route": "Vocational training, apprenticeships, diplomas and degrees are possible routes; requirements vary by role and employer.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would coordinates event details. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/13-1121.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/13-1121.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/13-1121.00"
+      ]
+    },
+    {
+      "slug": "electrician",
+      "title": "Electrician",
+      "onet_code": "47-2111.00",
+      "category": "Skilled Trades & Technical Work",
+      "field": "Skilled Trades & Technical Work",
+      "description": "Electrician: installs and maintains electrical systems; diagnoses faults; follows safety procedures.",
+      "skills": [
+        "electrical wiring",
+        "installation",
+        "maintenance",
+        "tools"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "installs and maintains electrical systems",
+        "diagnoses faults",
+        "follows safety procedures"
+      ],
+      "growth": [],
+      "keywords": "trade installation craft hands-on electrical wiring repair tools maintenance construction",
+      "interests": [
+        "electrical wiring",
+        "installation",
+        "maintenance",
+        "tools",
+        "trade",
+        "hands-on",
+        "repair",
+        "craft",
+        "construction"
+      ],
+      "activities": [
+        "installs and maintains electrical systems",
+        "diagnoses faults",
+        "follows safety procedures"
+      ],
+      "work_preferences": [
+        "hands-on",
+        "field",
+        "structured"
+      ],
+      "education_band": 1,
+      "education_route": "ITI/CTS, apprenticeships and trade-specific vocational training are common routes. Any permit or certificate depends on the work and jurisdiction.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would installs and maintains electrical systems. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/47-2111.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/47-2111.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/47-2111.00"
+      ]
+    },
+    {
+      "slug": "plumber",
+      "title": "Plumber",
+      "onet_code": "47-2152.00",
+      "category": "Skilled Trades & Technical Work",
+      "field": "Skilled Trades & Technical Work",
+      "description": "Plumber: installs and repairs plumbing systems; inspects work; follows safety procedures.",
+      "skills": [
+        "plumbing",
+        "pipes",
+        "repair",
+        "tools"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "installs and repairs plumbing systems",
+        "inspects work",
+        "follows safety procedures"
+      ],
+      "growth": [],
+      "keywords": "trade craft pipes plumbing hands-on repair tools construction",
+      "interests": [
+        "plumbing",
+        "pipes",
+        "repair",
+        "tools",
+        "trade",
+        "hands-on",
+        "craft",
+        "construction"
+      ],
+      "activities": [
+        "installs and repairs plumbing systems",
+        "inspects work",
+        "follows safety procedures"
+      ],
+      "work_preferences": [
+        "hands-on",
+        "field",
+        "structured"
+      ],
+      "education_band": 1,
+      "education_route": "ITI/CTS, apprenticeships and trade-specific vocational training are common routes. Any permit or certificate depends on the work and jurisdiction.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would installs and repairs plumbing systems. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/47-2152.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/47-2152.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/47-2152.00"
+      ]
+    },
+    {
+      "slug": "heating-and-air-conditioning-mechanic",
+      "title": "Heating and Air Conditioning Mechanic",
+      "onet_code": "49-9021.00",
+      "category": "Skilled Trades & Technical Work",
+      "field": "Skilled Trades & Technical Work",
+      "description": "Heating and Air Conditioning Mechanic: installs or services HVAC equipment; diagnoses faults; maintains systems.",
+      "skills": [
+        "HVAC",
+        "mechanical repair",
+        "heating",
+        "cooling"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "installs or services HVAC equipment",
+        "diagnoses faults",
+        "maintains systems"
+      ],
+      "growth": [],
+      "keywords": "trade craft heating HVAC mechanical repair cooling hands-on repair tools construction",
+      "interests": [
+        "HVAC",
+        "mechanical repair",
+        "heating",
+        "cooling",
+        "trade",
+        "hands-on",
+        "repair",
+        "tools",
+        "craft",
+        "construction"
+      ],
+      "activities": [
+        "installs or services HVAC equipment",
+        "diagnoses faults",
+        "maintains systems"
+      ],
+      "work_preferences": [
+        "hands-on",
+        "field",
+        "structured"
+      ],
+      "education_band": 1,
+      "education_route": "ITI/CTS, apprenticeships and trade-specific vocational training are common routes. Any permit or certificate depends on the work and jurisdiction.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would installs or services HVAC equipment. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/49-9021.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/49-9021.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/49-9021.00"
+      ]
+    },
+    {
+      "slug": "welder",
+      "title": "Welder",
+      "onet_code": "51-4121.00",
+      "category": "Skilled Trades & Technical Work",
+      "field": "Skilled Trades & Technical Work",
+      "description": "Welder: joins metal parts; uses welding equipment; inspects finished work.",
+      "skills": [
+        "welding",
+        "metalwork",
+        "fabrication",
+        "manufacturing"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "joins metal parts",
+        "uses welding equipment",
+        "inspects finished work"
+      ],
+      "growth": [],
+      "keywords": "trade welding craft manufacturing metalwork hands-on repair fabrication tools construction",
+      "interests": [
+        "welding",
+        "metalwork",
+        "fabrication",
+        "manufacturing",
+        "trade",
+        "hands-on",
+        "repair",
+        "tools",
+        "craft",
+        "construction"
+      ],
+      "activities": [
+        "joins metal parts",
+        "uses welding equipment",
+        "inspects finished work"
+      ],
+      "work_preferences": [
+        "hands-on",
+        "field",
+        "structured"
+      ],
+      "education_band": 1,
+      "education_route": "ITI/CTS, apprenticeships and trade-specific vocational training are common routes. Any permit or certificate depends on the work and jurisdiction.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would joins metal parts. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/51-4121.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/51-4121.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/51-4121.00"
+      ]
+    },
+    {
+      "slug": "automotive-service-technician",
+      "title": "Automotive Service Technician",
+      "onet_code": "49-3023.00",
+      "category": "Skilled Trades & Technical Work",
+      "field": "Skilled Trades & Technical Work",
+      "description": "Automotive Service Technician: inspects vehicles; diagnoses issues; maintains and repairs components.",
+      "skills": [
+        "automotive",
+        "mechanics",
+        "diagnosis",
+        "repair"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "inspects vehicles",
+        "diagnoses issues",
+        "maintains and repairs components"
+      ],
+      "growth": [],
+      "keywords": "trade automotive craft hands-on repair tools mechanics diagnosis construction",
+      "interests": [
+        "automotive",
+        "mechanics",
+        "diagnosis",
+        "repair",
+        "trade",
+        "hands-on",
+        "tools",
+        "craft",
+        "construction"
+      ],
+      "activities": [
+        "inspects vehicles",
+        "diagnoses issues",
+        "maintains and repairs components"
+      ],
+      "work_preferences": [
+        "hands-on",
+        "field",
+        "structured"
+      ],
+      "education_band": 1,
+      "education_route": "ITI/CTS, apprenticeships and trade-specific vocational training are common routes. Any permit or certificate depends on the work and jurisdiction.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would inspects vehicles. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/49-3023.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/49-3023.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/49-3023.00"
+      ]
+    },
+    {
+      "slug": "machinist",
+      "title": "Machinist",
+      "onet_code": "51-4041.00",
+      "category": "Skilled Trades & Technical Work",
+      "field": "Skilled Trades & Technical Work",
+      "description": "Machinist: operates machine tools; produces parts; checks dimensions.",
+      "skills": [
+        "machining",
+        "manufacturing",
+        "precision",
+        "machine tools"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "operates machine tools",
+        "produces parts",
+        "checks dimensions"
+      ],
+      "growth": [],
+      "keywords": "trade machine tools precision craft manufacturing hands-on repair tools machining construction",
+      "interests": [
+        "machining",
+        "manufacturing",
+        "precision",
+        "machine tools",
+        "trade",
+        "hands-on",
+        "repair",
+        "tools",
+        "craft",
+        "construction"
+      ],
+      "activities": [
+        "operates machine tools",
+        "produces parts",
+        "checks dimensions"
+      ],
+      "work_preferences": [
+        "hands-on",
+        "field",
+        "structured"
+      ],
+      "education_band": 1,
+      "education_route": "ITI/CTS, apprenticeships and trade-specific vocational training are common routes. Any permit or certificate depends on the work and jurisdiction.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would operates machine tools. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/51-4041.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/51-4041.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/51-4041.00"
+      ]
+    },
+    {
+      "slug": "solar-photovoltaic-installer",
+      "title": "Solar Photovoltaic Installer",
+      "onet_code": "47-2231.00",
+      "category": "Skilled Trades & Technical Work",
+      "field": "Skilled Trades & Technical Work",
+      "description": "Solar Photovoltaic Installer: installs photovoltaic systems; works with electrical components; follows safety procedures.",
+      "skills": [
+        "solar",
+        "renewable energy",
+        "electrical work",
+        "installation"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "installs photovoltaic systems",
+        "works with electrical components",
+        "follows safety procedures"
+      ],
+      "growth": [],
+      "keywords": "trade renewable energy solar installation craft hands-on repair tools electrical work construction",
+      "interests": [
+        "solar",
+        "renewable energy",
+        "electrical work",
+        "installation",
+        "trade",
+        "hands-on",
+        "repair",
+        "tools",
+        "craft",
+        "construction"
+      ],
+      "activities": [
+        "installs photovoltaic systems",
+        "works with electrical components",
+        "follows safety procedures"
+      ],
+      "work_preferences": [
+        "hands-on",
+        "field",
+        "structured"
+      ],
+      "education_band": 1,
+      "education_route": "ITI/CTS, apprenticeships and trade-specific vocational training are common routes. Any permit or certificate depends on the work and jurisdiction.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would installs photovoltaic systems. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/47-2231.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/47-2231.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/47-2231.00"
+      ]
+    },
+    {
+      "slug": "athlete",
+      "title": "Athlete",
+      "onet_code": "27-2021.00",
+      "category": "Sports & Recreation",
+      "field": "Sports & Recreation",
+      "description": "Athlete: trains and competes in a sport; maintains performance; follows coaching plans.",
+      "skills": [
+        "sports",
+        "competition",
+        "fitness",
+        "performance"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "trains and competes in a sport",
+        "maintains performance",
+        "follows coaching plans"
+      ],
+      "growth": [],
+      "keywords": "movement competition fitness sport coaching sports performance",
+      "interests": [
+        "sports",
+        "competition",
+        "fitness",
+        "performance",
+        "sport",
+        "coaching",
+        "movement"
+      ],
+      "activities": [
+        "trains and competes in a sport",
+        "maintains performance",
+        "follows coaching plans"
+      ],
+      "work_preferences": [
+        "active",
+        "team",
+        "people-facing"
+      ],
+      "education_band": 1,
+      "education_route": "Routes vary by sport and role. Coaching or fitness qualifications may be requested by an employer or sport body; check current rules.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would trains and competes in a sport. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/27-2021.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/27-2021.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/27-2021.00"
+      ]
+    },
+    {
+      "slug": "coach-and-scout",
+      "title": "Coach and Scout",
+      "onet_code": "27-2022.00",
+      "category": "Sports & Recreation",
+      "field": "Sports & Recreation",
+      "description": "Coach and Scout: instructs participants; plans practice; evaluates performance.",
+      "skills": [
+        "sports",
+        "coaching",
+        "youth development",
+        "fitness"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "instructs participants",
+        "plans practice",
+        "evaluates performance"
+      ],
+      "growth": [],
+      "keywords": "movement fitness sport youth development coaching sports competition",
+      "interests": [
+        "sports",
+        "coaching",
+        "youth development",
+        "fitness",
+        "sport",
+        "movement",
+        "competition"
+      ],
+      "activities": [
+        "instructs participants",
+        "plans practice",
+        "evaluates performance"
+      ],
+      "work_preferences": [
+        "active",
+        "team",
+        "people-facing"
+      ],
+      "education_band": 2,
+      "education_route": "Routes vary by sport and role. Coaching or fitness qualifications may be requested by an employer or sport body; check current rules.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would instructs participants. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/27-2022.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/27-2022.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/27-2022.00"
+      ]
+    },
+    {
+      "slug": "exercise-trainer-and-group-fitness-instructor",
+      "title": "Exercise Trainer and Group Fitness Instructor",
+      "onet_code": "39-9031.00",
+      "category": "Sports & Recreation",
+      "field": "Sports & Recreation",
+      "description": "Exercise Trainer and Group Fitness Instructor: instructs exercise; demonstrates movement; supports participant progress.",
+      "skills": [
+        "fitness",
+        "health",
+        "coaching",
+        "movement"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "instructs exercise",
+        "demonstrates movement",
+        "supports participant progress"
+      ],
+      "growth": [],
+      "keywords": "movement health fitness sport coaching sports competition",
+      "interests": [
+        "fitness",
+        "health",
+        "coaching",
+        "movement",
+        "sports",
+        "sport",
+        "competition"
+      ],
+      "activities": [
+        "instructs exercise",
+        "demonstrates movement",
+        "supports participant progress"
+      ],
+      "work_preferences": [
+        "active",
+        "team",
+        "people-facing"
+      ],
+      "education_band": 1,
+      "education_route": "Routes vary by sport and role. Coaching or fitness qualifications may be requested by an employer or sport body; check current rules.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would instructs exercise. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/39-9031.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/39-9031.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/39-9031.00"
+      ]
+    },
+    {
+      "slug": "chief-executive",
+      "title": "Chief Executive",
+      "onet_code": "11-1011.00",
+      "category": "Entrepreneurship & Leadership",
+      "field": "Entrepreneurship & Leadership",
+      "description": "Chief Executive: sets organizational direction; makes executive decisions; leads an organization.",
+      "skills": [
+        "entrepreneurship",
+        "startup",
+        "business",
+        "leadership"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "sets organizational direction",
+        "makes executive decisions",
+        "leads an organization"
+      ],
+      "growth": [],
+      "keywords": "innovation startup leadership business entrepreneurship owner",
+      "interests": [
+        "entrepreneurship",
+        "startup",
+        "business",
+        "leadership",
+        "owner",
+        "innovation"
+      ],
+      "activities": [
+        "sets organizational direction",
+        "makes executive decisions",
+        "leads an organization"
+      ],
+      "work_preferences": [
+        "independent",
+        "team",
+        "leadership"
+      ],
+      "education_band": 4,
+      "education_route": "There is no single education or entrance route for starting a business. Registrations and licences depend on activity, location and scale; verify with relevant authorities.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would sets organizational direction. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/11-1011.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/11-1011.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/11-1011.00"
+      ]
+    },
+    {
+      "slug": "software-developer",
+      "title": "Software Developer",
+      "onet_code": "15-1252.00",
+      "category": "Computing & Digital Technology",
+      "field": "Computing & Digital Technology",
+      "description": "Software Developer: designs and develops software; tests applications; resolves technical issues.",
+      "skills": [
+        "software",
+        "programming",
+        "systems",
+        "technology"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "designs and develops software",
+        "tests applications",
+        "resolves technical issues"
+      ],
+      "growth": [],
+      "keywords": "software technology computing data digital programming systems",
+      "interests": [
+        "software",
+        "programming",
+        "systems",
+        "technology",
+        "computing",
+        "data",
+        "digital"
+      ],
+      "activities": [
+        "designs and develops software",
+        "tests applications",
+        "resolves technical issues"
+      ],
+      "work_preferences": [
+        "independent",
+        "research",
+        "team"
+      ],
+      "education_band": 3,
+      "education_route": "Routes include relevant degrees, diplomas, vocational training and demonstrated work. Role and employer requirements vary.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would designs and develops software. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/15-1252.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/15-1252.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/15-1252.00"
+      ]
+    },
+    {
+      "slug": "data-scientist",
+      "title": "Data Scientist",
+      "onet_code": "15-2051.00",
+      "category": "Computing & Digital Technology",
+      "field": "Computing & Digital Technology",
+      "description": "Data Scientist: analyzes data; builds statistical or computational models; explains findings.",
+      "skills": [
+        "data",
+        "statistics",
+        "analytics",
+        "research"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "analyzes data",
+        "builds statistical or computational models",
+        "explains findings"
+      ],
+      "growth": [],
+      "keywords": "analytics statistics software technology computing data digital programming research",
+      "interests": [
+        "data",
+        "statistics",
+        "analytics",
+        "research",
+        "computing",
+        "technology",
+        "software",
+        "digital",
+        "programming"
+      ],
+      "activities": [
+        "analyzes data",
+        "builds statistical or computational models",
+        "explains findings"
+      ],
+      "work_preferences": [
+        "independent",
+        "research",
+        "team"
+      ],
+      "education_band": 4,
+      "education_route": "Routes include relevant degrees, diplomas, vocational training and demonstrated work. Role and employer requirements vary.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would analyzes data. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/15-2051.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/15-2051.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/15-2051.00"
+      ]
+    },
+    {
+      "slug": "information-security-analyst",
+      "title": "Information Security Analyst",
+      "onet_code": "15-1212.00",
+      "category": "Computing & Digital Technology",
+      "field": "Computing & Digital Technology",
+      "description": "Information Security Analyst: reviews security risks; investigates events; supports information protection.",
+      "skills": [
+        "cybersecurity",
+        "networks",
+        "investigation",
+        "risk"
+      ],
+      "technologies": [],
+      "responsibilities": [
+        "reviews security risks",
+        "investigates events",
+        "supports information protection"
+      ],
+      "growth": [],
+      "keywords": "investigation software technology risk computing networks data digital cybersecurity programming",
+      "interests": [
+        "cybersecurity",
+        "networks",
+        "investigation",
+        "risk",
+        "computing",
+        "technology",
+        "software",
+        "data",
+        "digital",
+        "programming"
+      ],
+      "activities": [
+        "reviews security risks",
+        "investigates events",
+        "supports information protection"
+      ],
+      "work_preferences": [
+        "independent",
+        "research",
+        "team"
+      ],
+      "education_band": 3,
+      "education_route": "Routes include relevant degrees, diplomas, vocational training and demonstrated work. Role and employer requirements vary.",
+      "entrance_exams": [],
+      "licensure": [],
+      "projects": [
+        "Learning activity: create a small, supervised portfolio example that demonstrates how you would reviews security risks. Use a fictional or public brief; do not represent it as certified professional work."
+      ],
+      "resources": [
+        {
+          "title": "O*NET occupation profile",
+          "url": "https://www.onetonline.org/link/summary/15-1212.00"
+        },
+        {
+          "title": "India National Career Service",
+          "url": "https://www.ncs.gov.in/"
+        }
+      ],
+      "source_url": "https://www.onetonline.org/link/summary/15-1212.00",
+      "india_sources": [
+        "https://www.onetonline.org/link/summary/15-1212.00"
+      ]
+    }
+  ]
+}
